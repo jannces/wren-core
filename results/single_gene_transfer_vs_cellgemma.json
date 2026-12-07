@@ -1,0 +1,3373 @@
+{
+  "elapsed_sec": 330.77,
+  "smoke_test": false,
+  "frozen_wren_core_sha256": "8659bf583df6e7cbdcfe94ffcd1636ec9cb52bc835817c0fbd2c650f19395de1",
+  "first_seen_dedup_verified": true,
+  "dedup_stats": {
+    "K562__k562": {
+      "n_targets": 1169,
+      "duplicates_removed": 1120,
+      "mean_unique_tokens": 113.2
+    },
+    "RPE1__rpe1": {
+      "n_targets": 1237,
+      "duplicates_removed": 1560,
+      "mean_unique_tokens": 120.3
+    },
+    "HepG2__hepg2": {
+      "n_targets": 1106,
+      "duplicates_removed": 881,
+      "mean_unique_tokens": 104.4
+    },
+    "Jurkat__jurkat": {
+      "n_targets": 1259,
+      "duplicates_removed": 1027,
+      "mean_unique_tokens": 111.8
+    },
+    "HCT116__k562": {
+      "n_targets": 672,
+      "duplicates_removed": 525,
+      "mean_unique_tokens": 113.1
+    },
+    "HCT116__vcc": {
+      "n_targets": 672,
+      "duplicates_removed": 490,
+      "mean_unique_tokens": 112.3
+    },
+    "HEK293T__k562": {
+      "n_targets": 74,
+      "duplicates_removed": 54,
+      "mean_unique_tokens": 96.3
+    },
+    "HEK293T__vcc": {
+      "n_targets": 74,
+      "duplicates_removed": 63,
+      "mean_unique_tokens": 105.0
+    },
+    "H1_hESC__vcc": {
+      "n_targets": 61,
+      "duplicates_removed": 142,
+      "mean_unique_tokens": 101.0
+    }
+  },
+  "axes": {
+    "full_6019": {
+      "pooled_all_7": {
+        "n_total_perts": 5578,
+        "models": {
+          "NoChange": {
+            "mae": 0.051466,
+            "pds": 0.5,
+            "des": 0.02492,
+            "overall_vcc": 0.0,
+            "weighted_slope_arc": 0.0,
+            "weighted_r_ctx": 0.0
+          },
+          "SimpleRefMean": {
+            "mae": 0.054609,
+            "pds": 0.67446,
+            "des": 0.18672,
+            "overall_vcc": 0.15126,
+            "weighted_slope_arc": 0.0,
+            "weighted_r_ctx": 0.0
+          },
+          "CellularAI_Public": {
+            "mae": 0.049453,
+            "pds": 0.54183,
+            "des": 0.14777,
+            "overall_vcc": 0.08292,
+            "weighted_slope_arc": 0.02468,
+            "weighted_r_ctx": 0.11129
+          },
+          "WREN_Core_Ablation_a0_v2": {
+            "mae": 0.050539,
+            "pds": 0.62843,
+            "des": 0.16857,
+            "overall_vcc": 0.14073,
+            "weighted_slope_arc": 0.02525,
+            "weighted_r_ctx": 0.11849
+          },
+          "WREN_Core_RawTrace": {
+            "mae": 0.049485,
+            "pds": 0.62303,
+            "des": 0.18455,
+            "overall_vcc": 0.14942,
+            "weighted_slope_arc": 0.04638,
+            "weighted_r_ctx": 0.17884
+          },
+          "WREN_Core_ChemNorm": {
+            "mae": 0.050094,
+            "pds": 0.63504,
+            "des": 0.17276,
+            "overall_vcc": 0.14945,
+            "weighted_slope_arc": 0.04123,
+            "weighted_r_ctx": 0.16516
+          },
+          "Deranged_Sigma_Null": {
+            "mae": 0.050337,
+            "pds": 0.6227,
+            "des": 0.166,
+            "overall_vcc": 0.13733,
+            "weighted_slope_arc": 0.03015,
+            "weighted_r_ctx": 0.1267
+          },
+          "Deranged_FullContext_Null": {
+            "mae": 0.050775,
+            "pds": 0.62031,
+            "des": 0.16434,
+            "overall_vcc": 0.13234,
+            "weighted_slope_arc": 0.02597,
+            "weighted_r_ctx": 0.10736
+          },
+          "CellGemma_Raw": {
+            "mae": 0.054945,
+            "pds": 0.50434,
+            "des": 0.11015,
+            "overall_vcc": 0.00949,
+            "weighted_slope_arc": 0.00533,
+            "weighted_r_ctx": 0.02308
+          },
+          "CellGemma_NTCUnitMatched": {
+            "mae": 0.051457,
+            "pds": 0.503,
+            "des": 0.09803,
+            "overall_vcc": 0.02705,
+            "weighted_slope_arc": 0.00431,
+            "weighted_r_ctx": 0.0219
+          }
+        },
+        "bootstrap_ci95": {
+          "vs_CellGemma_Raw": {
+            "mae_gain": {
+              "diff": 0.00485,
+              "ci95_lo": 0.0045,
+              "ci95_hi": 0.0052,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": 0.1307,
+              "ci95_lo": 0.12351,
+              "ci95_hi": 0.13785,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.06262,
+              "ci95_lo": 0.05544,
+              "ci95_hi": 0.06976,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.13995,
+              "ci95_lo": 0.13234,
+              "ci95_hi": 0.14768,
+              "p_positive": 1.0
+            }
+          },
+          "vs_CellGemma_NTCUnitMatched": {
+            "mae_gain": {
+              "diff": 0.00136,
+              "ci95_lo": 0.00111,
+              "ci95_hi": 0.00162,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": 0.13204,
+              "ci95_lo": 0.12618,
+              "ci95_hi": 0.13779,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.07473,
+              "ci95_lo": 0.06784,
+              "ci95_hi": 0.08166,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.1224,
+              "ci95_lo": 0.11637,
+              "ci95_hi": 0.12846,
+              "p_positive": 1.0
+            }
+          },
+          "vs_CellularAI_Public": {
+            "mae_gain": {
+              "diff": -0.00064,
+              "ci95_lo": -0.00083,
+              "ci95_hi": -0.00045,
+              "p_positive": 0.0
+            },
+            "pds_gain": {
+              "diff": 0.09321,
+              "ci95_lo": 0.08836,
+              "ci95_hi": 0.09818,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.025,
+              "ci95_lo": 0.01845,
+              "ci95_hi": 0.03148,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.06653,
+              "ci95_lo": 0.06163,
+              "ci95_hi": 0.07146,
+              "p_positive": 1.0
+            }
+          },
+          "vs_SimpleRefMean": {
+            "mae_gain": {
+              "diff": 0.00451,
+              "ci95_lo": 0.00443,
+              "ci95_hi": 0.0046,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": -0.03943,
+              "ci95_lo": -0.04143,
+              "ci95_hi": -0.03747,
+              "p_positive": 0.0
+            },
+            "des_gain": {
+              "diff": -0.01395,
+              "ci95_lo": -0.0184,
+              "ci95_hi": -0.0095,
+              "p_positive": 0.0
+            },
+            "vcc_gain": {
+              "diff": -0.00181,
+              "ci95_lo": -0.004,
+              "ci95_hi": 0.00035,
+              "p_positive": 0.0524
+            }
+          },
+          "vs_WREN_Core_RawTrace": {
+            "mae_gain": {
+              "diff": -0.00061,
+              "ci95_lo": -0.00064,
+              "ci95_hi": -0.00058,
+              "p_positive": 0.0
+            },
+            "pds_gain": {
+              "diff": 0.01201,
+              "ci95_lo": 0.01114,
+              "ci95_hi": 0.0129,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": -0.01178,
+              "ci95_lo": -0.01467,
+              "ci95_hi": -0.00895,
+              "p_positive": 0.0
+            },
+            "vcc_gain": {
+              "diff": 3e-05,
+              "ci95_lo": -0.0012,
+              "ci95_hi": 0.00125,
+              "p_positive": 0.5188
+            }
+          },
+          "vs_Deranged_Sigma_Null": {
+            "mae_gain": {
+              "diff": 0.00024,
+              "ci95_lo": 0.00019,
+              "ci95_hi": 0.0003,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": 0.01234,
+              "ci95_lo": 0.01093,
+              "ci95_hi": 0.01382,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.00677,
+              "ci95_lo": 0.00489,
+              "ci95_hi": 0.00875,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.01211,
+              "ci95_lo": 0.01077,
+              "ci95_hi": 0.0135,
+              "p_positive": 1.0
+            }
+          },
+          "vs_Deranged_FullContext_Null": {
+            "mae_gain": {
+              "diff": 0.00068,
+              "ci95_lo": 0.00061,
+              "ci95_hi": 0.00075,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": 0.01472,
+              "ci95_lo": 0.01314,
+              "ci95_hi": 0.01636,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.00842,
+              "ci95_lo": 0.00594,
+              "ci95_hi": 0.01097,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.01711,
+              "ci95_lo": 0.0155,
+              "ci95_hi": 0.01881,
+              "p_positive": 1.0
+            }
+          }
+        }
+      },
+      "in_pretraining_5": {
+        "n_total_perts": 4832,
+        "models": {
+          "NoChange": {
+            "mae": 0.053944,
+            "pds": 0.5,
+            "des": 0.02276,
+            "overall_vcc": 0.0,
+            "weighted_slope_arc": 0.0,
+            "weighted_r_ctx": 0.0
+          },
+          "SimpleRefMean": {
+            "mae": 0.056205,
+            "pds": 0.67205,
+            "des": 0.20051,
+            "overall_vcc": 0.16136,
+            "weighted_slope_arc": 0.0,
+            "weighted_r_ctx": 0.0
+          },
+          "CellularAI_Public": {
+            "mae": 0.051636,
+            "pds": 0.54168,
+            "des": 0.13581,
+            "overall_vcc": 0.08061,
+            "weighted_slope_arc": 0.02671,
+            "weighted_r_ctx": 0.12194
+          },
+          "WREN_Core_Ablation_a0_v2": {
+            "mae": 0.052109,
+            "pds": 0.62299,
+            "des": 0.17923,
+            "overall_vcc": 0.1467,
+            "weighted_slope_arc": 0.02657,
+            "weighted_r_ctx": 0.12324
+          },
+          "WREN_Core_RawTrace": {
+            "mae": 0.050815,
+            "pds": 0.61806,
+            "des": 0.19444,
+            "overall_vcc": 0.1566,
+            "weighted_slope_arc": 0.04525,
+            "weighted_r_ctx": 0.18711
+          },
+          "WREN_Core_ChemNorm": {
+            "mae": 0.051415,
+            "pds": 0.63039,
+            "des": 0.18397,
+            "overall_vcc": 0.15754,
+            "weighted_slope_arc": 0.04233,
+            "weighted_r_ctx": 0.17538
+          },
+          "Deranged_Sigma_Null": {
+            "mae": 0.051894,
+            "pds": 0.61989,
+            "des": 0.17801,
+            "overall_vcc": 0.14554,
+            "weighted_slope_arc": 0.03221,
+            "weighted_r_ctx": 0.13869
+          },
+          "Deranged_FullContext_Null": {
+            "mae": 0.052404,
+            "pds": 0.6174,
+            "des": 0.17644,
+            "overall_vcc": 0.1402,
+            "weighted_slope_arc": 0.02771,
+            "weighted_r_ctx": 0.11743
+          },
+          "CellGemma_Raw": {
+            "mae": 0.057611,
+            "pds": 0.50496,
+            "des": 0.12646,
+            "overall_vcc": 0.01602,
+            "weighted_slope_arc": 0.00605,
+            "weighted_r_ctx": 0.02615
+          },
+          "CellGemma_NTCUnitMatched": {
+            "mae": 0.053724,
+            "pds": 0.50344,
+            "des": 0.1119,
+            "overall_vcc": 0.03405,
+            "weighted_slope_arc": 0.00487,
+            "weighted_r_ctx": 0.02477
+          }
+        },
+        "bootstrap_ci95": {
+          "vs_CellGemma_Raw": {
+            "mae_gain": {
+              "diff": 0.0062,
+              "ci95_lo": 0.0058,
+              "ci95_hi": 0.00658,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": 0.12543,
+              "ci95_lo": 0.1178,
+              "ci95_hi": 0.13321,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.05751,
+              "ci95_lo": 0.04959,
+              "ci95_hi": 0.06545,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.14152,
+              "ci95_lo": 0.13316,
+              "ci95_hi": 0.15015,
+              "p_positive": 1.0
+            }
+          },
+          "vs_CellGemma_NTCUnitMatched": {
+            "mae_gain": {
+              "diff": 0.00231,
+              "ci95_lo": 0.00204,
+              "ci95_hi": 0.00258,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": 0.12696,
+              "ci95_lo": 0.12091,
+              "ci95_hi": 0.13304,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.07207,
+              "ci95_lo": 0.06423,
+              "ci95_hi": 0.07982,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.12349,
+              "ci95_lo": 0.11703,
+              "ci95_hi": 0.13017,
+              "p_positive": 1.0
+            }
+          },
+          "vs_CellularAI_Public": {
+            "mae_gain": {
+              "diff": 0.00022,
+              "ci95_lo": 3e-05,
+              "ci95_hi": 0.00041,
+              "p_positive": 0.99
+            },
+            "pds_gain": {
+              "diff": 0.08871,
+              "ci95_lo": 0.08345,
+              "ci95_hi": 0.0939,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.04816,
+              "ci95_lo": 0.04177,
+              "ci95_hi": 0.05434,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.07693,
+              "ci95_lo": 0.07172,
+              "ci95_hi": 0.0821,
+              "p_positive": 1.0
+            }
+          },
+          "vs_SimpleRefMean": {
+            "mae_gain": {
+              "diff": 0.00479,
+              "ci95_lo": 0.0047,
+              "ci95_hi": 0.00488,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": -0.04166,
+              "ci95_lo": -0.04373,
+              "ci95_hi": -0.03964,
+              "p_positive": 0.0
+            },
+            "des_gain": {
+              "diff": -0.01653,
+              "ci95_lo": -0.02166,
+              "ci95_hi": -0.01133,
+              "p_positive": 0.0
+            },
+            "vcc_gain": {
+              "diff": -0.00381,
+              "ci95_lo": -0.00618,
+              "ci95_hi": -0.00145,
+              "p_positive": 0.0011
+            }
+          },
+          "vs_WREN_Core_RawTrace": {
+            "mae_gain": {
+              "diff": -0.0006,
+              "ci95_lo": -0.00064,
+              "ci95_hi": -0.00056,
+              "p_positive": 0.0
+            },
+            "pds_gain": {
+              "diff": 0.01233,
+              "ci95_lo": 0.01135,
+              "ci95_hi": 0.01333,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": -0.01047,
+              "ci95_lo": -0.01363,
+              "ci95_hi": -0.00735,
+              "p_positive": 0.0
+            },
+            "vcc_gain": {
+              "diff": 0.00094,
+              "ci95_lo": -0.00037,
+              "ci95_hi": 0.00228,
+              "p_positive": 0.9225
+            }
+          },
+          "vs_Deranged_Sigma_Null": {
+            "mae_gain": {
+              "diff": 0.00048,
+              "ci95_lo": 0.00043,
+              "ci95_hi": 0.00053,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": 0.0105,
+              "ci95_lo": 0.0092,
+              "ci95_hi": 0.01184,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.00596,
+              "ci95_lo": 0.00388,
+              "ci95_hi": 0.00813,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.012,
+              "ci95_lo": 0.01069,
+              "ci95_hi": 0.01334,
+              "p_positive": 1.0
+            }
+          },
+          "vs_Deranged_FullContext_Null": {
+            "mae_gain": {
+              "diff": 0.00099,
+              "ci95_lo": 0.00092,
+              "ci95_hi": 0.00106,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": 0.01299,
+              "ci95_lo": 0.01145,
+              "ci95_hi": 0.01459,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.00753,
+              "ci95_lo": 0.00476,
+              "ci95_hi": 0.01032,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.01734,
+              "ci95_lo": 0.01565,
+              "ci95_hi": 0.01907,
+              "p_positive": 1.0
+            }
+          }
+        }
+      },
+      "unseen_by_cellgemma_2": {
+        "n_total_perts": 746,
+        "models": {
+          "NoChange": {
+            "mae": 0.035414,
+            "pds": 0.5,
+            "des": 0.03887,
+            "overall_vcc": 0.0,
+            "weighted_slope_arc": 0.0,
+            "weighted_r_ctx": 0.0
+          },
+          "SimpleRefMean": {
+            "mae": 0.044275,
+            "pds": 0.69009,
+            "des": 0.09741,
+            "overall_vcc": 0.06362,
+            "weighted_slope_arc": 0.0,
+            "weighted_r_ctx": 0.0
+          },
+          "CellularAI_Public": {
+            "mae": 0.035316,
+            "pds": 0.54284,
+            "des": 0.22518,
+            "overall_vcc": 0.0941,
+            "weighted_slope_arc": 0.01155,
+            "weighted_r_ctx": 0.04226
+          },
+          "WREN_Core_Ablation_a0_v2": {
+            "mae": 0.040369,
+            "pds": 0.66364,
+            "des": 0.09952,
+            "overall_vcc": 0.08349,
+            "weighted_slope_arc": 0.01671,
+            "weighted_r_ctx": 0.08778
+          },
+          "WREN_Core_RawTrace": {
+            "mae": 0.04087,
+            "pds": 0.65525,
+            "des": 0.12047,
+            "overall_vcc": 0.08044,
+            "weighted_slope_arc": 0.05369,
+            "weighted_r_ctx": 0.12527
+          },
+          "WREN_Core_ChemNorm": {
+            "mae": 0.041542,
+            "pds": 0.66514,
+            "des": 0.10017,
+            "overall_vcc": 0.07368,
+            "weighted_slope_arc": 0.03413,
+            "weighted_r_ctx": 0.09897
+          },
+          "Deranged_Sigma_Null": {
+            "mae": 0.040254,
+            "pds": 0.64091,
+            "des": 0.08817,
+            "overall_vcc": 0.06548,
+            "weighted_slope_arc": 0.01685,
+            "weighted_r_ctx": 0.04907
+          },
+          "Deranged_FullContext_Null": {
+            "mae": 0.040225,
+            "pds": 0.63921,
+            "des": 0.08598,
+            "overall_vcc": 0.06386,
+            "weighted_slope_arc": 0.01466,
+            "weighted_r_ctx": 0.04218
+          },
+          "CellGemma_Raw": {
+            "mae": 0.037678,
+            "pds": 0.5003,
+            "des": 0.00447,
+            "overall_vcc": -0.03305,
+            "weighted_slope_arc": 0.00071,
+            "weighted_r_ctx": 0.00319
+          },
+          "CellGemma_NTCUnitMatched": {
+            "mae": 0.036773,
+            "pds": 0.50016,
+            "des": 0.0082,
+            "overall_vcc": -0.02332,
+            "weighted_slope_arc": 0.00067,
+            "weighted_r_ctx": 0.00325
+          }
+        },
+        "bootstrap_ci95": {
+          "vs_CellGemma_Raw": {
+            "mae_gain": {
+              "diff": -0.00386,
+              "ci95_lo": -0.00445,
+              "ci95_hi": -0.00331,
+              "p_positive": 0.0
+            },
+            "pds_gain": {
+              "diff": 0.16484,
+              "ci95_lo": 0.14768,
+              "ci95_hi": 0.18338,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.0957,
+              "ci95_lo": 0.08632,
+              "ci95_hi": 0.10572,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.10672,
+              "ci95_lo": 0.09176,
+              "ci95_hi": 0.12252,
+              "p_positive": 1.0
+            }
+          },
+          "vs_CellGemma_NTCUnitMatched": {
+            "mae_gain": {
+              "diff": -0.00477,
+              "ci95_lo": -0.00536,
+              "ci95_hi": -0.00422,
+              "p_positive": 0.0
+            },
+            "pds_gain": {
+              "diff": 0.16498,
+              "ci95_lo": 0.1476,
+              "ci95_hi": 0.18381,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.09197,
+              "ci95_lo": 0.08231,
+              "ci95_hi": 0.10214,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.097,
+              "ci95_lo": 0.0818,
+              "ci95_hi": 0.11317,
+              "p_positive": 1.0
+            }
+          },
+          "vs_CellularAI_Public": {
+            "mae_gain": {
+              "diff": -0.00623,
+              "ci95_lo": -0.00681,
+              "ci95_hi": -0.00567,
+              "p_positive": 0.0
+            },
+            "pds_gain": {
+              "diff": 0.12231,
+              "ci95_lo": 0.10658,
+              "ci95_hi": 0.13967,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": -0.12501,
+              "ci95_lo": -0.14945,
+              "ci95_hi": -0.1013,
+              "p_positive": 0.0
+            },
+            "vcc_gain": {
+              "diff": -0.02042,
+              "ci95_lo": -0.03733,
+              "ci95_hi": -0.00259,
+              "p_positive": 0.0113
+            }
+          },
+          "vs_SimpleRefMean": {
+            "mae_gain": {
+              "diff": 0.00273,
+              "ci95_lo": 0.00244,
+              "ci95_hi": 0.00301,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": -0.02494,
+              "ci95_lo": -0.03141,
+              "ci95_hi": -0.01858,
+              "p_positive": 0.0
+            },
+            "des_gain": {
+              "diff": 0.00276,
+              "ci95_lo": -0.00215,
+              "ci95_hi": 0.00727,
+              "p_positive": 0.8738
+            },
+            "vcc_gain": {
+              "diff": 0.01005,
+              "ci95_lo": 0.00391,
+              "ci95_hi": 0.01607,
+              "p_positive": 0.9995
+            }
+          },
+          "vs_WREN_Core_RawTrace": {
+            "mae_gain": {
+              "diff": -0.00067,
+              "ci95_lo": -0.00076,
+              "ci95_hi": -0.00058,
+              "p_positive": 0.0
+            },
+            "pds_gain": {
+              "diff": 0.00989,
+              "ci95_lo": 0.00843,
+              "ci95_hi": 0.01143,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": -0.02031,
+              "ci95_lo": -0.02749,
+              "ci95_hi": -0.01374,
+              "p_positive": 0.0
+            },
+            "vcc_gain": {
+              "diff": -0.00677,
+              "ci95_lo": -0.00966,
+              "ci95_hi": -0.00405,
+              "p_positive": 0.0
+            }
+          },
+          "vs_Deranged_Sigma_Null": {
+            "mae_gain": {
+              "diff": -0.00129,
+              "ci95_lo": -0.00151,
+              "ci95_hi": -0.00107,
+              "p_positive": 0.0
+            },
+            "pds_gain": {
+              "diff": 0.02423,
+              "ci95_lo": 0.0179,
+              "ci95_hi": 0.031,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.012,
+              "ci95_lo": 0.00751,
+              "ci95_hi": 0.01698,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.0082,
+              "ci95_lo": 0.00222,
+              "ci95_hi": 0.01451,
+              "p_positive": 0.997
+            }
+          },
+          "vs_Deranged_FullContext_Null": {
+            "mae_gain": {
+              "diff": -0.00132,
+              "ci95_lo": -0.00155,
+              "ci95_hi": -0.00109,
+              "p_positive": 0.0
+            },
+            "pds_gain": {
+              "diff": 0.02593,
+              "ci95_lo": 0.01952,
+              "ci95_hi": 0.03287,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.01419,
+              "ci95_lo": 0.00924,
+              "ci95_hi": 0.01961,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.00982,
+              "ci95_lo": 0.00353,
+              "ci95_hi": 0.01633,
+              "p_positive": 0.9992
+            }
+          }
+        }
+      },
+      "per_line": {
+        "K562": {
+          "n_eval": 1169,
+          "n_genes": 6019,
+          "models": {
+            "NoChange": {
+              "mae": 0.042845290951420395,
+              "pds": 0.5,
+              "des": 0.022241231822070145,
+              "slope_calib": 0.0,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.0
+            },
+            "SimpleRefMean": {
+              "mae": 0.05088898133422473,
+              "pds": 0.7514457386596669,
+              "des": 0.2212064235055326,
+              "slope_calib": 0.38736,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.17288
+            },
+            "CellularAI_Public": {
+              "mae": 0.04089173606682734,
+              "pds": 0.5616006245825376,
+              "des": 0.16874977666096885,
+              "slope_calib": 1.04098,
+              "slope_arc": 0.04248,
+              "r_ctx": 0.15595,
+              "overall_vcc": 0.10621
+            },
+            "WREN_Core_Ablation_a0_v2": {
+              "mae": 0.04516418443332834,
+              "pds": 0.69318847627641,
+              "des": 0.18668541606260536,
+              "slope_calib": 0.52684,
+              "slope_arc": 0.02835,
+              "r_ctx": 0.10017,
+              "overall_vcc": 0.16681
+            },
+            "WREN_Core_RawTrace": {
+              "mae": 0.042633588783711,
+              "pds": 0.677576842401303,
+              "des": 0.21405029080561908,
+              "slope_calib": 0.64065,
+              "slope_arc": 0.0542,
+              "r_ctx": 0.19152,
+              "overall_vcc": 0.18542
+            },
+            "WREN_Core_ChemNorm": {
+              "mae": 0.0443101114025131,
+              "pds": 0.7061788848916648,
+              "des": 0.19780944985492113,
+              "slope_calib": 0.56925,
+              "slope_arc": 0.05665,
+              "r_ctx": 0.17884,
+              "overall_vcc": 0.18591
+            },
+            "Deranged_Sigma_Null": {
+              "mae": 0.04512677164608391,
+              "pds": 0.6859561210260496,
+              "des": 0.18301143492135682,
+              "slope_calib": 0.53822,
+              "slope_arc": 0.02629,
+              "r_ctx": 0.0941,
+              "overall_vcc": 0.16103
+            },
+            "Deranged_FullContext_Null": {
+              "mae": 0.04676012879152748,
+              "pds": 0.681187527098445,
+              "des": 0.1770016473273716,
+              "slope_calib": 0.48003,
+              "slope_arc": 0.01238,
+              "r_ctx": 0.03932,
+              "overall_vcc": 0.14309
+            },
+            "CellGemma_Raw__k562": {
+              "mae": 0.04770943761113913,
+              "pds": 0.4990647374526876,
+              "des": 0.05434293972800944,
+              "slope_calib": -0.0483,
+              "slope_arc": -0.00279,
+              "r_ctx": -0.00995,
+              "overall_vcc": -0.02752
+            },
+            "CellGemma_UnitMatched__k562": {
+              "mae": 0.04461363533931936,
+              "pds": 0.49952541101749537,
+              "des": 0.05748483630055231,
+              "slope_calib": -0.04841,
+              "slope_arc": -0.00214,
+              "r_ctx": -0.00855,
+              "overall_vcc": -0.00206
+            },
+            "CellGemma_Raw": {
+              "mae": 0.04770943761113913,
+              "pds": 0.4990647374526876,
+              "des": 0.05434293972800944,
+              "slope_calib": -0.0483,
+              "slope_arc": -0.00279,
+              "r_ctx": -0.00995,
+              "overall_vcc": -0.02752,
+              "chosen_decoder": "k562"
+            },
+            "CellGemma_NTCUnitMatched": {
+              "mae": 0.04461363533931936,
+              "pds": 0.49952541101749537,
+              "des": 0.05748483630055231,
+              "slope_calib": -0.04841,
+              "slope_arc": -0.00214,
+              "r_ctx": -0.00855,
+              "overall_vcc": -0.00206,
+              "chosen_decoder": "k562"
+            }
+          }
+        },
+        "RPE1": {
+          "n_eval": 1237,
+          "n_genes": 6019,
+          "models": {
+            "NoChange": {
+              "mae": 0.06318737043696201,
+              "pds": 0.5,
+              "des": 0.0064672594987873885,
+              "slope_calib": 0.0,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.0
+            },
+            "SimpleRefMean": {
+              "mae": 0.06141238027448251,
+              "pds": 0.5860234464318884,
+              "des": 0.16510199752161345,
+              "slope_calib": 0.65662,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.11994
+            },
+            "CellularAI_Public": {
+              "mae": 0.06055592900514538,
+              "pds": 0.520312871991691,
+              "des": 0.07580318890764166,
+              "slope_calib": 1.44963,
+              "slope_arc": 0.01686,
+              "r_ctx": 0.10014,
+              "overall_vcc": 0.05069
+            },
+            "WREN_Core_Ablation_a0_v2": {
+              "mae": 0.05799057359683042,
+              "pds": 0.5561333008923877,
+              "des": 0.1330036184316331,
+              "slope_calib": 0.9782,
+              "slope_arc": 0.031,
+              "r_ctx": 0.17991,
+              "overall_vcc": 0.10729
+            },
+            "WREN_Core_RawTrace": {
+              "mae": 0.05723414253063509,
+              "pds": 0.5523417653630116,
+              "des": 0.14072408468990696,
+              "slope_calib": 1.04655,
+              "slope_arc": 0.04519,
+              "r_ctx": 0.22175,
+              "overall_vcc": 0.11134
+            },
+            "WREN_Core_ChemNorm": {
+              "mae": 0.05720691501158194,
+              "pds": 0.556507418250125,
+              "des": 0.1325464416100922,
+              "slope_calib": 1.03133,
+              "slope_arc": 0.03881,
+              "r_ctx": 0.21816,
+              "overall_vcc": 0.11152
+            },
+            "Deranged_Sigma_Null": {
+              "mae": 0.057569469400933895,
+              "pds": 0.5567389524190741,
+              "des": 0.13388342253113686,
+              "slope_calib": 1.00173,
+              "slope_arc": 0.03634,
+              "r_ctx": 0.20261,
+              "overall_vcc": 0.11021
+            },
+            "Deranged_FullContext_Null": {
+              "mae": 0.05764676333027027,
+              "pds": 0.5583060593930926,
+              "des": 0.13635560200434949,
+              "slope_calib": 0.96742,
+              "slope_arc": 0.03808,
+              "r_ctx": 0.1984,
+              "overall_vcc": 0.11168
+            },
+            "CellGemma_Raw__rpe1": {
+              "mae": 0.06352114928891475,
+              "pds": 0.5091756860344345,
+              "des": 0.23958927563114663,
+              "slope_calib": 0.2779,
+              "slope_arc": 0.0105,
+              "r_ctx": 0.04758,
+              "overall_vcc": 0.08257
+            },
+            "CellGemma_UnitMatched__rpe1": {
+              "mae": 0.05910756703266385,
+              "pds": 0.5057621921707439,
+              "des": 0.19577040499610393,
+              "slope_calib": 0.31129,
+              "slope_arc": 0.00815,
+              "r_ctx": 0.04427,
+              "overall_vcc": 0.08888
+            },
+            "CellGemma_Raw": {
+              "mae": 0.06352114928891475,
+              "pds": 0.5091756860344345,
+              "des": 0.23958927563114663,
+              "slope_calib": 0.2779,
+              "slope_arc": 0.0105,
+              "r_ctx": 0.04758,
+              "overall_vcc": 0.08257,
+              "chosen_decoder": "rpe1"
+            },
+            "CellGemma_NTCUnitMatched": {
+              "mae": 0.05910756703266385,
+              "pds": 0.5057621921707439,
+              "des": 0.19577040499610393,
+              "slope_calib": 0.31129,
+              "slope_arc": 0.00815,
+              "r_ctx": 0.04427,
+              "overall_vcc": 0.08888,
+              "chosen_decoder": "rpe1"
+            }
+          }
+        },
+        "HepG2": {
+          "n_eval": 1106,
+          "n_genes": 6019,
+          "models": {
+            "NoChange": {
+              "mae": 0.05833610595361167,
+              "pds": 0.5,
+              "des": 0.048824593128390596,
+              "slope_calib": 0.0,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.0
+            },
+            "SimpleRefMean": {
+              "mae": 0.05817604927501918,
+              "pds": 0.6987333589716315,
+              "des": 0.26259273481017864,
+              "slope_calib": 0.53955,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.20832
+            },
+            "CellularAI_Public": {
+              "mae": 0.0551020910116543,
+              "pds": 0.5540359863516975,
+              "des": 0.21386903825008285,
+              "slope_calib": 1.13779,
+              "slope_arc": 0.02595,
+              "r_ctx": 0.11791,
+              "overall_vcc": 0.11234
+            },
+            "WREN_Core_Ablation_a0_v2": {
+              "mae": 0.05474516726749345,
+              "pds": 0.642087993912268,
+              "des": 0.24726109193432408,
+              "slope_calib": 0.73067,
+              "slope_arc": 0.02158,
+              "r_ctx": 0.10474,
+              "overall_vcc": 0.18478
+            },
+            "WREN_Core_RawTrace": {
+              "mae": 0.05421942687911251,
+              "pds": 0.639918830239009,
+              "des": 0.27726343820967897,
+              "slope_calib": 0.76995,
+              "slope_arc": 0.0359,
+              "r_ctx": 0.15072,
+              "overall_vcc": 0.19686
+            },
+            "WREN_Core_ChemNorm": {
+              "mae": 0.05469156290345633,
+              "pds": 0.6542446384590838,
+              "des": 0.253717643607064,
+              "slope_calib": 0.72539,
+              "slope_arc": 0.02928,
+              "r_ctx": 0.12824,
+              "overall_vcc": 0.19546
+            },
+            "Deranged_Sigma_Null": {
+              "mae": 0.05471562436468875,
+              "pds": 0.6286794367211344,
+              "des": 0.24408250689932467,
+              "slope_calib": 0.75555,
+              "slope_arc": 0.02018,
+              "r_ctx": 0.09974,
+              "overall_vcc": 0.1749
+            },
+            "Deranged_FullContext_Null": {
+              "mae": 0.05493625302095213,
+              "pds": 0.6234606793058022,
+              "des": 0.2404761818948266,
+              "slope_calib": 0.74625,
+              "slope_arc": 0.01803,
+              "r_ctx": 0.08611,
+              "overall_vcc": 0.1689
+            },
+            "CellGemma_Raw__hepg2": {
+              "mae": 0.06671253125731855,
+              "pds": 0.5052653972981598,
+              "des": 0.13881655087697642,
+              "slope_calib": 0.06298,
+              "slope_arc": 0.00492,
+              "r_ctx": 0.01511,
+              "overall_vcc": -0.01282
+            },
+            "CellGemma_UnitMatched__hepg2": {
+              "mae": 0.06032563428265574,
+              "pds": 0.5038678373004508,
+              "des": 0.12702074043146694,
+              "slope_calib": 0.06973,
+              "slope_arc": 0.00394,
+              "r_ctx": 0.01432,
+              "overall_vcc": 0.01861
+            },
+            "CellGemma_Raw": {
+              "mae": 0.06671253125731855,
+              "pds": 0.5052653972981598,
+              "des": 0.13881655087697642,
+              "slope_calib": 0.06298,
+              "slope_arc": 0.00492,
+              "r_ctx": 0.01511,
+              "overall_vcc": -0.01282,
+              "chosen_decoder": "hepg2"
+            },
+            "CellGemma_NTCUnitMatched": {
+              "mae": 0.06032563428265574,
+              "pds": 0.5038678373004508,
+              "des": 0.12702074043146694,
+              "slope_calib": 0.06973,
+              "slope_arc": 0.00394,
+              "r_ctx": 0.01432,
+              "overall_vcc": 0.01861,
+              "chosen_decoder": "hepg2"
+            }
+          }
+        },
+        "Jurkat": {
+          "n_eval": 1259,
+          "n_genes": 6019,
+          "models": {
+            "NoChange": {
+              "mae": 0.05232463106365387,
+              "pds": 0.5,
+              "des": 0.017474185861795076,
+              "slope_calib": 0.0,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.0
+            },
+            "SimpleRefMean": {
+              "mae": 0.05503603095519066,
+              "pds": 0.664577206276968,
+              "des": 0.16748678250727245,
+              "slope_calib": 0.47926,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.14334
+            },
+            "CellularAI_Public": {
+              "mae": 0.05045020934636285,
+              "pds": 0.5353316218615476,
+              "des": 0.10157539154908403,
+              "slope_calib": 1.22832,
+              "slope_arc": 0.02386,
+              "r_ctx": 0.12163,
+              "overall_vcc": 0.06403
+            },
+            "WREN_Core_Ablation_a0_v2": {
+              "mae": 0.05119567445029687,
+              "pds": 0.6105294660637369,
+              "des": 0.16435035440100174,
+              "slope_calib": 0.66126,
+              "slope_arc": 0.0255,
+              "r_ctx": 0.10712,
+              "overall_vcc": 0.13071
+            },
+            "WREN_Core_RawTrace": {
+              "mae": 0.04992469543552101,
+              "pds": 0.612878214849901,
+              "des": 0.1645733693718674,
+              "slope_calib": 0.76337,
+              "slope_arc": 0.04626,
+              "r_ctx": 0.1847,
+              "overall_vcc": 0.14045
+            },
+            "WREN_Core_ChemNorm": {
+              "mae": 0.05014286266053653,
+              "pds": 0.6156581989642775,
+              "des": 0.16697235066306007,
+              "slope_calib": 0.73675,
+              "slope_arc": 0.04462,
+              "r_ctx": 0.17492,
+              "overall_vcc": 0.14172
+            },
+            "Deranged_Sigma_Null": {
+              "mae": 0.05085653375615513,
+              "pds": 0.6161917185138229,
+              "des": 0.16475585207381477,
+              "slope_calib": 0.68165,
+              "slope_arc": 0.04445,
+              "r_ctx": 0.15223,
+              "overall_vcc": 0.13678
+            },
+            "Deranged_FullContext_Null": {
+              "mae": 0.05101545417282013,
+              "pds": 0.6140734249176991,
+              "des": 0.16496318088730796,
+              "slope_calib": 0.66671,
+              "slope_arc": 0.04077,
+              "r_ctx": 0.13925,
+              "overall_vcc": 0.13443
+            },
+            "CellGemma_Raw__jurkat": {
+              "mae": 0.05418423313161456,
+              "pds": 0.5060215099929158,
+              "des": 0.07718075628367642,
+              "slope_calib": 0.27223,
+              "slope_arc": 0.01064,
+              "r_ctx": 0.04604,
+              "overall_vcc": 0.01242
+            },
+            "CellGemma_UnitMatched__jurkat": {
+              "mae": 0.05212071463954025,
+              "pds": 0.5044070608944692,
+              "des": 0.07199171775789125,
+              "slope_calib": 0.29257,
+              "slope_arc": 0.00875,
+              "r_ctx": 0.0432,
+              "overall_vcc": 0.02273
+            },
+            "CellGemma_Raw": {
+              "mae": 0.05418423313161456,
+              "pds": 0.5060215099929158,
+              "des": 0.07718075628367642,
+              "slope_calib": 0.27223,
+              "slope_arc": 0.01064,
+              "r_ctx": 0.04604,
+              "overall_vcc": 0.01242,
+              "chosen_decoder": "jurkat"
+            },
+            "CellGemma_NTCUnitMatched": {
+              "mae": 0.05212071463954025,
+              "pds": 0.5044070608944692,
+              "des": 0.07199171775789125,
+              "slope_calib": 0.29257,
+              "slope_arc": 0.00875,
+              "r_ctx": 0.0432,
+              "overall_vcc": 0.02273,
+              "chosen_decoder": "jurkat"
+            }
+          }
+        },
+        "HCT116": {
+          "n_eval": 672,
+          "n_genes": 6019,
+          "models": {
+            "NoChange": {
+              "mae": 0.03559898360821888,
+              "pds": 0.5,
+              "des": 0.03571428571428571,
+              "slope_calib": 0.0,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.0
+            },
+            "SimpleRefMean": {
+              "mae": 0.044526607950625095,
+              "pds": 0.6985420658576397,
+              "des": 0.09020203438774245,
+              "slope_calib": 0.31369,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.0676
+            },
+            "CellularAI_Public": {
+              "mae": 0.03516548509343491,
+              "pds": 0.5394799872258889,
+              "des": 0.21807734291151573,
+              "slope_calib": 0.78649,
+              "slope_arc": 0.00909,
+              "r_ctx": 0.03928,
+              "overall_vcc": 0.09342
+            },
+            "WREN_Core_Ablation_a0_v2": {
+              "mae": 0.040582235690991064,
+              "pds": 0.6705144241004897,
+              "des": 0.093567885398894,
+              "slope_calib": 0.38974,
+              "slope_arc": 0.01672,
+              "r_ctx": 0.08758,
+              "overall_vcc": 0.08701
+            },
+            "WREN_Core_RawTrace": {
+              "mae": 0.04121712959522722,
+              "pds": 0.6615791994890355,
+              "des": 0.11388845142419994,
+              "slope_calib": 0.3853,
+              "slope_arc": 0.05226,
+              "r_ctx": 0.12167,
+              "overall_vcc": 0.08214
+            },
+            "WREN_Core_ChemNorm": {
+              "mae": 0.04179695705040567,
+              "pds": 0.6712795401319992,
+              "des": 0.09401168011588938,
+              "slope_calib": 0.37795,
+              "slope_arc": 0.03088,
+              "r_ctx": 0.09402,
+              "overall_vcc": 0.0763
+            },
+            "Deranged_Sigma_Null": {
+              "mae": 0.040549473963613115,
+              "pds": 0.6467226421119864,
+              "des": 0.08098614052542097,
+              "slope_calib": 0.38917,
+              "slope_arc": 0.01617,
+              "r_ctx": 0.04688,
+              "overall_vcc": 0.06711
+            },
+            "Deranged_FullContext_Null": {
+              "mae": 0.04051147602193228,
+              "pds": 0.6452633773330495,
+              "des": 0.08098762599036097,
+              "slope_calib": 0.38938,
+              "slope_arc": 0.01536,
+              "r_ctx": 0.04415,
+              "overall_vcc": 0.06649
+            },
+            "CellGemma_Raw__k562": {
+              "mae": 0.04600881402490388,
+              "pds": 0.5001485877510468,
+              "des": 0.021943541314602782,
+              "slope_calib": 0.00434,
+              "slope_arc": 0.0006,
+              "r_ctx": 0.00177,
+              "overall_vcc": -0.10213
+            },
+            "CellGemma_UnitMatched__k562": {
+              "mae": 0.042857479190746395,
+              "pds": 0.5002350791285217,
+              "des": 0.027843900596273934,
+              "slope_calib": 0.00499,
+              "slope_arc": 0.00055,
+              "r_ctx": 0.00177,
+              "overall_vcc": -0.07053
+            },
+            "CellGemma_Raw__vcc": {
+              "mae": 0.037809860368504124,
+              "pds": 0.5003504009651552,
+              "des": 0.004684007580880059,
+              "slope_calib": 0.02586,
+              "slope_arc": 0.00091,
+              "r_ctx": 0.00404,
+              "overall_vcc": -0.03119
+            },
+            "CellGemma_UnitMatched__vcc": {
+              "mae": 0.036926093840138924,
+              "pds": 0.5003193527783691,
+              "des": 0.005671429186953736,
+              "slope_calib": 0.02862,
+              "slope_arc": 0.00085,
+              "r_ctx": 0.00412,
+              "overall_vcc": -0.0226
+            },
+            "CellGemma_Raw": {
+              "mae": 0.037809860368504124,
+              "pds": 0.5003504009651552,
+              "des": 0.004684007580880059,
+              "slope_calib": 0.02586,
+              "slope_arc": 0.00091,
+              "r_ctx": 0.00404,
+              "overall_vcc": -0.03119,
+              "chosen_decoder": "vcc"
+            },
+            "CellGemma_NTCUnitMatched": {
+              "mae": 0.036926093840138924,
+              "pds": 0.5003193527783691,
+              "des": 0.005671429186953736,
+              "slope_calib": 0.02862,
+              "slope_arc": 0.00085,
+              "r_ctx": 0.00412,
+              "overall_vcc": -0.0226,
+              "chosen_decoder": "vcc"
+            }
+          }
+        },
+        "HEK293T": {
+          "n_eval": 74,
+          "n_genes": 6019,
+          "models": {
+            "NoChange": {
+              "mae": 0.03373481709664115,
+              "pds": 0.5,
+              "des": 0.06756756756756757,
+              "slope_calib": 0.0,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.0
+            },
+            "SimpleRefMean": {
+              "mae": 0.041988443249786275,
+              "pds": 0.6132913735653461,
+              "des": 0.16283622378136134,
+              "slope_calib": 0.25146,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.02803
+            },
+            "CellularAI_Public": {
+              "mae": 0.03668018667437907,
+              "pds": 0.5733061828952241,
+              "des": 0.28967541045315526,
+              "slope_calib": 0.33188,
+              "slope_arc": 0.03389,
+              "r_ctx": 0.06936,
+              "overall_vcc": 0.09917
+            },
+            "WREN_Core_Ablation_a0_v2": {
+              "mae": 0.038431874135643154,
+              "pds": 0.6012587930396149,
+              "des": 0.1536022025562273,
+              "slope_calib": 0.32629,
+              "slope_arc": 0.01658,
+              "r_ctx": 0.08962,
+              "overall_vcc": 0.05185
+            },
+            "WREN_Core_RawTrace": {
+              "mae": 0.03771703500236151,
+              "pds": 0.597741577193632,
+              "des": 0.18027385071455998,
+              "slope_calib": 0.38144,
+              "slope_arc": 0.06665,
+              "r_ctx": 0.15793,
+              "overall_vcc": 0.0661
+            },
+            "WREN_Core_ChemNorm": {
+              "mae": 0.039223265660510015,
+              "pds": 0.6094039244724175,
+              "des": 0.156074864457032,
+              "slope_calib": 0.33892,
+              "slope_arc": 0.06367,
+              "r_ctx": 0.14388,
+              "overall_vcc": 0.05034
+            },
+            "Deranged_Sigma_Null": {
+              "mae": 0.03757136962274987,
+              "pds": 0.5881155127730471,
+              "des": 0.15339534342811476,
+              "slope_calib": 0.33244,
+              "slope_arc": 0.02301,
+              "r_ctx": 0.06891,
+              "overall_vcc": 0.05152
+            },
+            "Deranged_FullContext_Null": {
+              "mae": 0.037623138413060524,
+              "pds": 0.5842280636801185,
+              "des": 0.1313262462223595,
+              "slope_calib": 0.32208,
+              "slope_arc": 0.0083,
+              "r_ctx": 0.02425,
+              "overall_vcc": 0.04052
+            },
+            "CellGemma_Raw__k562": {
+              "mae": 0.045955449077722005,
+              "pds": 0.5007404664938913,
+              "des": 0.012607881439816686,
+              "slope_calib": -0.00516,
+              "slope_arc": 0.00069,
+              "r_ctx": 0.00213,
+              "overall_vcc": -0.13991
+            },
+            "CellGemma_UnitMatched__k562": {
+              "mae": 0.04202302146419196,
+              "pds": 0.5001851166234728,
+              "des": 0.01811783461515717,
+              "slope_calib": -0.00656,
+              "slope_arc": 0.0006,
+              "r_ctx": 0.00202,
+              "overall_vcc": -0.09945
+            },
+            "CellGemma_Raw__vcc": {
+              "mae": 0.036484849747628584,
+              "pds": 0.49981488337652724,
+              "des": 0.0025331022713542756,
+              "slope_calib": -0.02644,
+              "slope_arc": -0.00106,
+              "r_ctx": -0.00456,
+              "overall_vcc": -0.05055
+            },
+            "CellGemma_UnitMatched__vcc": {
+              "mae": 0.035382632330653606,
+              "pds": 0.4987041836356905,
+              "des": 0.03118571185701198,
+              "slope_calib": -0.0304,
+              "slope_arc": -0.00098,
+              "r_ctx": -0.00461,
+              "overall_vcc": -0.03015
+            },
+            "CellGemma_Raw": {
+              "mae": 0.036484849747628584,
+              "pds": 0.49981488337652724,
+              "des": 0.0025331022713542756,
+              "slope_calib": -0.02644,
+              "slope_arc": -0.00106,
+              "r_ctx": -0.00456,
+              "overall_vcc": -0.05055,
+              "chosen_decoder": "vcc"
+            },
+            "CellGemma_NTCUnitMatched": {
+              "mae": 0.035382632330653606,
+              "pds": 0.4987041836356905,
+              "des": 0.03118571185701198,
+              "slope_calib": -0.0304,
+              "slope_arc": -0.00098,
+              "r_ctx": -0.00461,
+              "overall_vcc": -0.03015,
+              "chosen_decoder": "vcc"
+            }
+          }
+        },
+        "H1_hESC": {
+          "n_eval": 61,
+          "n_genes": 6019,
+          "models": {
+            "NoChange": {
+              "mae": 0.03296182964689756,
+              "pds": 0.5,
+              "des": 0.0,
+              "slope_calib": 0.0,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.0
+            },
+            "SimpleRefMean": {
+              "mae": 0.040853908800685186,
+              "pds": 0.5655737704918034,
+              "des": 0.07747391872690677,
+              "slope_calib": 0.40249,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": -0.01027
+            },
+            "CellularAI_Public": {
+              "mae": 0.03826917143024978,
+              "pds": 0.49999999999999994,
+              "des": 0.0130834171442019,
+              "slope_calib": 0.00097,
+              "slope_arc": -0.00343,
+              "r_ctx": -0.00797,
+              "overall_vcc": -0.04931
+            },
+            "WREN_Core_Ablation_a0_v2": {
+              "mae": 0.03701942853249655,
+              "pds": 0.5445355191256831,
+              "des": 0.047491820220052,
+              "slope_calib": 0.55836,
+              "slope_arc": 0.01528,
+              "r_ctx": 0.08391,
+              "overall_vcc": 0.00449
+            },
+            "WREN_Core_RawTrace": {
+              "mae": 0.034087401954736425,
+              "pds": 0.5207650273224044,
+              "des": 0.02276580755627158,
+              "slope_calib": 0.75472,
+              "slope_arc": 0.02386,
+              "r_ctx": 0.11002,
+              "overall_vcc": 0.01005
+            },
+            "WREN_Core_ChemNorm": {
+              "mae": 0.03694822909844764,
+              "pds": 0.5478142076502733,
+              "des": 0.047981842503478256,
+              "slope_calib": 0.5511,
+              "slope_arc": 0.02867,
+              "r_ctx": 0.10579,
+              "overall_vcc": 0.00756
+            },
+            "Deranged_Sigma_Null": {
+              "mae": 0.03675840097732831,
+              "pds": 0.5510928961748636,
+              "des": 0.05289736633265519,
+              "slope_calib": 0.57473,
+              "slope_arc": 0.02717,
+              "r_ctx": 0.12346,
+              "overall_vcc": 0.0133
+            },
+            "Deranged_FullContext_Null": {
+              "mae": 0.03700034763874808,
+              "pds": 0.551912568306011,
+              "des": 0.05435502648539585,
+              "slope_calib": 0.51776,
+              "slope_arc": 0.01755,
+              "r_ctx": 0.08954,
+              "overall_vcc": 0.01189
+            },
+            "CellGemma_Raw__vcc": {
+              "mae": 0.033181759887340456,
+              "pds": 0.5051912568306011,
+              "des": 0.007833467611274894,
+              "slope_calib": 0.69722,
+              "slope_arc": 0.01068,
+              "r_ctx": 0.07269,
+              "overall_vcc": 0.00385
+            },
+            "CellGemma_UnitMatched__vcc": {
+              "mae": 0.0325431906770383,
+              "pds": 0.5032786885245901,
+              "des": 0.003615671381703062,
+              "slope_calib": 0.82539,
+              "slope_arc": 0.00984,
+              "r_ctx": 0.07722,
+              "overall_vcc": 0.00762
+            },
+            "CellGemma_Raw": {
+              "mae": 0.033181759887340456,
+              "pds": 0.5051912568306011,
+              "des": 0.007833467611274894,
+              "slope_calib": 0.69722,
+              "slope_arc": 0.01068,
+              "r_ctx": 0.07269,
+              "overall_vcc": 0.00385,
+              "chosen_decoder": "vcc"
+            },
+            "CellGemma_NTCUnitMatched": {
+              "mae": 0.0325431906770383,
+              "pds": 0.5032786885245901,
+              "des": 0.003615671381703062,
+              "slope_calib": 0.82539,
+              "slope_arc": 0.00984,
+              "r_ctx": 0.07722,
+              "overall_vcc": 0.00762,
+              "chosen_decoder": "vcc"
+            }
+          }
+        }
+      }
+    },
+    "strict_intersection": {
+      "pooled_all_7": {
+        "n_total_perts": 5578,
+        "models": {
+          "NoChange": {
+            "mae": 0.051545,
+            "pds": 0.5,
+            "des": 0.0337,
+            "overall_vcc": 0.0,
+            "weighted_slope_arc": 0.0,
+            "weighted_r_ctx": 0.0
+          },
+          "SimpleRefMean": {
+            "mae": 0.054698,
+            "pds": 0.67387,
+            "des": 0.18419,
+            "overall_vcc": 0.14743,
+            "weighted_slope_arc": 0.0,
+            "weighted_r_ctx": 0.0
+          },
+          "CellularAI_Public": {
+            "mae": 0.04953,
+            "pds": 0.54173,
+            "des": 0.14775,
+            "overall_vcc": 0.08019,
+            "weighted_slope_arc": 0.02469,
+            "weighted_r_ctx": 0.11131
+          },
+          "WREN_Core_Ablation_a0_v2": {
+            "mae": 0.050622,
+            "pds": 0.62838,
+            "des": 0.16883,
+            "overall_vcc": 0.13817,
+            "weighted_slope_arc": 0.02538,
+            "weighted_r_ctx": 0.11906
+          },
+          "WREN_Core_RawTrace": {
+            "mae": 0.049558,
+            "pds": 0.62289,
+            "des": 0.18433,
+            "overall_vcc": 0.14674,
+            "weighted_slope_arc": 0.04655,
+            "weighted_r_ctx": 0.17944
+          },
+          "WREN_Core_ChemNorm": {
+            "mae": 0.05017,
+            "pds": 0.63497,
+            "des": 0.173,
+            "overall_vcc": 0.14693,
+            "weighted_slope_arc": 0.04153,
+            "weighted_r_ctx": 0.16624
+          },
+          "Deranged_Sigma_Null": {
+            "mae": 0.050421,
+            "pds": 0.62257,
+            "des": 0.16613,
+            "overall_vcc": 0.13466,
+            "weighted_slope_arc": 0.03032,
+            "weighted_r_ctx": 0.12741
+          },
+          "Deranged_FullContext_Null": {
+            "mae": 0.050863,
+            "pds": 0.62011,
+            "des": 0.16482,
+            "overall_vcc": 0.12971,
+            "weighted_slope_arc": 0.02609,
+            "weighted_r_ctx": 0.10788
+          },
+          "CellGemma_Raw": {
+            "mae": 0.055199,
+            "pds": 0.50441,
+            "des": 0.11389,
+            "overall_vcc": 0.00697,
+            "weighted_slope_arc": 0.00562,
+            "weighted_r_ctx": 0.02369
+          },
+          "CellGemma_NTCUnitMatched": {
+            "mae": 0.051527,
+            "pds": 0.50317,
+            "des": 0.10248,
+            "overall_vcc": 0.02595,
+            "weighted_slope_arc": 0.00454,
+            "weighted_r_ctx": 0.02248
+          }
+        },
+        "bootstrap_ci95": {
+          "vs_CellGemma_Raw": {
+            "mae_gain": {
+              "diff": 0.00503,
+              "ci95_lo": 0.00466,
+              "ci95_hi": 0.0054,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": 0.13056,
+              "ci95_lo": 0.12314,
+              "ci95_hi": 0.13796,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.05911,
+              "ci95_lo": 0.05192,
+              "ci95_hi": 0.06635,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.13995,
+              "ci95_lo": 0.13192,
+              "ci95_hi": 0.14804,
+              "p_positive": 1.0
+            }
+          },
+          "vs_CellGemma_NTCUnitMatched": {
+            "mae_gain": {
+              "diff": 0.00136,
+              "ci95_lo": 0.0011,
+              "ci95_hi": 0.00163,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": 0.1318,
+              "ci95_lo": 0.12584,
+              "ci95_hi": 0.13766,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.07052,
+              "ci95_lo": 0.06344,
+              "ci95_hi": 0.07762,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.12097,
+              "ci95_lo": 0.11473,
+              "ci95_hi": 0.12725,
+              "p_positive": 1.0
+            }
+          },
+          "vs_CellularAI_Public": {
+            "mae_gain": {
+              "diff": -0.00064,
+              "ci95_lo": -0.00083,
+              "ci95_hi": -0.00045,
+              "p_positive": 0.0
+            },
+            "pds_gain": {
+              "diff": 0.09324,
+              "ci95_lo": 0.08836,
+              "ci95_hi": 0.0982,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.02525,
+              "ci95_lo": 0.01869,
+              "ci95_hi": 0.03183,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.06673,
+              "ci95_lo": 0.0618,
+              "ci95_hi": 0.07175,
+              "p_positive": 1.0
+            }
+          },
+          "vs_SimpleRefMean": {
+            "mae_gain": {
+              "diff": 0.00453,
+              "ci95_lo": 0.00444,
+              "ci95_hi": 0.00462,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": -0.0389,
+              "ci95_lo": -0.04088,
+              "ci95_hi": -0.03696,
+              "p_positive": 0.0
+            },
+            "des_gain": {
+              "diff": -0.01119,
+              "ci95_lo": -0.01577,
+              "ci95_hi": -0.0066,
+              "p_positive": 0.0
+            },
+            "vcc_gain": {
+              "diff": -0.00051,
+              "ci95_lo": -0.00274,
+              "ci95_hi": 0.00175,
+              "p_positive": 0.334
+            }
+          },
+          "vs_WREN_Core_RawTrace": {
+            "mae_gain": {
+              "diff": -0.00061,
+              "ci95_lo": -0.00065,
+              "ci95_hi": -0.00058,
+              "p_positive": 0.0
+            },
+            "pds_gain": {
+              "diff": 0.01207,
+              "ci95_lo": 0.01119,
+              "ci95_hi": 0.01297,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": -0.01133,
+              "ci95_lo": -0.01425,
+              "ci95_hi": -0.00843,
+              "p_positive": 0.0
+            },
+            "vcc_gain": {
+              "diff": 0.00019,
+              "ci95_lo": -0.00105,
+              "ci95_hi": 0.00144,
+              "p_positive": 0.6218
+            }
+          },
+          "vs_Deranged_Sigma_Null": {
+            "mae_gain": {
+              "diff": 0.00025,
+              "ci95_lo": 0.00019,
+              "ci95_hi": 0.00031,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": 0.0124,
+              "ci95_lo": 0.01098,
+              "ci95_hi": 0.0139,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.00687,
+              "ci95_lo": 0.00494,
+              "ci95_hi": 0.00889,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.01226,
+              "ci95_lo": 0.01091,
+              "ci95_hi": 0.01366,
+              "p_positive": 1.0
+            }
+          },
+          "vs_Deranged_FullContext_Null": {
+            "mae_gain": {
+              "diff": 0.00069,
+              "ci95_lo": 0.00062,
+              "ci95_hi": 0.00077,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": 0.01486,
+              "ci95_lo": 0.01326,
+              "ci95_hi": 0.01651,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.00818,
+              "ci95_lo": 0.00561,
+              "ci95_hi": 0.01077,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.01722,
+              "ci95_lo": 0.01556,
+              "ci95_hi": 0.01896,
+              "p_positive": 1.0
+            }
+          }
+        }
+      },
+      "in_pretraining_5": {
+        "n_total_perts": 4832,
+        "models": {
+          "NoChange": {
+            "mae": 0.054026,
+            "pds": 0.5,
+            "des": 0.0298,
+            "overall_vcc": 0.0,
+            "weighted_slope_arc": 0.0,
+            "weighted_r_ctx": 0.0
+          },
+          "SimpleRefMean": {
+            "mae": 0.056296,
+            "pds": 0.67147,
+            "des": 0.19833,
+            "overall_vcc": 0.15821,
+            "weighted_slope_arc": 0.0,
+            "weighted_r_ctx": 0.0
+          },
+          "CellularAI_Public": {
+            "mae": 0.051716,
+            "pds": 0.54155,
+            "des": 0.13691,
+            "overall_vcc": 0.07875,
+            "weighted_slope_arc": 0.02671,
+            "weighted_r_ctx": 0.12194
+          },
+          "WREN_Core_Ablation_a0_v2": {
+            "mae": 0.052193,
+            "pds": 0.62297,
+            "des": 0.17979,
+            "overall_vcc": 0.14482,
+            "weighted_slope_arc": 0.0267,
+            "weighted_r_ctx": 0.12385
+          },
+          "WREN_Core_RawTrace": {
+            "mae": 0.050886,
+            "pds": 0.61793,
+            "des": 0.19488,
+            "overall_vcc": 0.15471,
+            "weighted_slope_arc": 0.04545,
+            "weighted_r_ctx": 0.18781
+          },
+          "WREN_Core_ChemNorm": {
+            "mae": 0.051488,
+            "pds": 0.63034,
+            "des": 0.18462,
+            "overall_vcc": 0.15574,
+            "weighted_slope_arc": 0.04266,
+            "weighted_r_ctx": 0.17662
+          },
+          "Deranged_Sigma_Null": {
+            "mae": 0.051979,
+            "pds": 0.61981,
+            "des": 0.17862,
+            "overall_vcc": 0.14363,
+            "weighted_slope_arc": 0.03241,
+            "weighted_r_ctx": 0.13954
+          },
+          "Deranged_FullContext_Null": {
+            "mae": 0.052494,
+            "pds": 0.61722,
+            "des": 0.17739,
+            "overall_vcc": 0.13831,
+            "weighted_slope_arc": 0.02787,
+            "weighted_r_ctx": 0.11811
+          },
+          "CellGemma_Raw": {
+            "mae": 0.057893,
+            "pds": 0.50504,
+            "des": 0.13077,
+            "overall_vcc": 0.01419,
+            "weighted_slope_arc": 0.00636,
+            "weighted_r_ctx": 0.02679
+          },
+          "CellGemma_NTCUnitMatched": {
+            "mae": 0.053794,
+            "pds": 0.50361,
+            "des": 0.11659,
+            "overall_vcc": 0.03366,
+            "weighted_slope_arc": 0.00512,
+            "weighted_r_ctx": 0.02539
+          }
+        },
+        "bootstrap_ci95": {
+          "vs_CellGemma_Raw": {
+            "mae_gain": {
+              "diff": 0.0064,
+              "ci95_lo": 0.00599,
+              "ci95_hi": 0.00681,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": 0.1253,
+              "ci95_lo": 0.11736,
+              "ci95_hi": 0.13345,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.05385,
+              "ci95_lo": 0.04574,
+              "ci95_hi": 0.06223,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.14155,
+              "ci95_lo": 0.13278,
+              "ci95_hi": 0.15067,
+              "p_positive": 1.0
+            }
+          },
+          "vs_CellGemma_NTCUnitMatched": {
+            "mae_gain": {
+              "diff": 0.00231,
+              "ci95_lo": 0.00202,
+              "ci95_hi": 0.00259,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": 0.12673,
+              "ci95_lo": 0.12052,
+              "ci95_hi": 0.13298,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.06803,
+              "ci95_lo": 0.06001,
+              "ci95_hi": 0.07598,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.12209,
+              "ci95_lo": 0.11538,
+              "ci95_hi": 0.12902,
+              "p_positive": 1.0
+            }
+          },
+          "vs_CellularAI_Public": {
+            "mae_gain": {
+              "diff": 0.00023,
+              "ci95_lo": 4e-05,
+              "ci95_hi": 0.00042,
+              "p_positive": 0.9914
+            },
+            "pds_gain": {
+              "diff": 0.08879,
+              "ci95_lo": 0.08352,
+              "ci95_hi": 0.09402,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.04771,
+              "ci95_lo": 0.04134,
+              "ci95_hi": 0.05396,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.07699,
+              "ci95_lo": 0.07173,
+              "ci95_hi": 0.08222,
+              "p_positive": 1.0
+            }
+          },
+          "vs_SimpleRefMean": {
+            "mae_gain": {
+              "diff": 0.00481,
+              "ci95_lo": 0.00472,
+              "ci95_hi": 0.0049,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": -0.04113,
+              "ci95_lo": -0.04319,
+              "ci95_hi": -0.03913,
+              "p_positive": 0.0
+            },
+            "des_gain": {
+              "diff": -0.01372,
+              "ci95_lo": -0.0191,
+              "ci95_hi": -0.0082,
+              "p_positive": 0.0
+            },
+            "vcc_gain": {
+              "diff": -0.00247,
+              "ci95_lo": -0.00491,
+              "ci95_hi": -1e-05,
+              "p_positive": 0.0249
+            }
+          },
+          "vs_WREN_Core_RawTrace": {
+            "mae_gain": {
+              "diff": -0.0006,
+              "ci95_lo": -0.00064,
+              "ci95_hi": -0.00057,
+              "p_positive": 0.0
+            },
+            "pds_gain": {
+              "diff": 0.01242,
+              "ci95_lo": 0.01142,
+              "ci95_hi": 0.01344,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": -0.01026,
+              "ci95_lo": -0.0134,
+              "ci95_hi": -0.00707,
+              "p_positive": 0.0
+            },
+            "vcc_gain": {
+              "diff": 0.00104,
+              "ci95_lo": -0.00029,
+              "ci95_hi": 0.00239,
+              "p_positive": 0.9383
+            }
+          },
+          "vs_Deranged_Sigma_Null": {
+            "mae_gain": {
+              "diff": 0.00049,
+              "ci95_lo": 0.00044,
+              "ci95_hi": 0.00055,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": 0.01053,
+              "ci95_lo": 0.00922,
+              "ci95_hi": 0.01189,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.006,
+              "ci95_lo": 0.00385,
+              "ci95_hi": 0.00819,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.01211,
+              "ci95_lo": 0.01078,
+              "ci95_hi": 0.01349,
+              "p_positive": 1.0
+            }
+          },
+          "vs_Deranged_FullContext_Null": {
+            "mae_gain": {
+              "diff": 0.00101,
+              "ci95_lo": 0.00093,
+              "ci95_hi": 0.00108,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": 0.01312,
+              "ci95_lo": 0.01156,
+              "ci95_hi": 0.01473,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.00723,
+              "ci95_lo": 0.0043,
+              "ci95_hi": 0.01014,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.01743,
+              "ci95_lo": 0.01572,
+              "ci95_hi": 0.01919,
+              "p_positive": 1.0
+            }
+          }
+        }
+      },
+      "unseen_by_cellgemma_2": {
+        "n_total_perts": 746,
+        "models": {
+          "NoChange": {
+            "mae": 0.035476,
+            "pds": 0.5,
+            "des": 0.05898,
+            "overall_vcc": 0.0,
+            "weighted_slope_arc": 0.0,
+            "weighted_r_ctx": 0.0
+          },
+          "SimpleRefMean": {
+            "mae": 0.044349,
+            "pds": 0.6894,
+            "des": 0.09261,
+            "overall_vcc": 0.05481,
+            "weighted_slope_arc": 0.0,
+            "weighted_r_ctx": 0.0
+          },
+          "CellularAI_Public": {
+            "mae": 0.035376,
+            "pds": 0.54293,
+            "des": 0.218,
+            "overall_vcc": 0.08589,
+            "weighted_slope_arc": 0.01158,
+            "weighted_r_ctx": 0.04248
+          },
+          "WREN_Core_Ablation_a0_v2": {
+            "mae": 0.040449,
+            "pds": 0.66345,
+            "des": 0.0978,
+            "overall_vcc": 0.07598,
+            "weighted_slope_arc": 0.01678,
+            "weighted_r_ctx": 0.08802
+          },
+          "WREN_Core_RawTrace": {
+            "mae": 0.040957,
+            "pds": 0.65508,
+            "des": 0.11601,
+            "overall_vcc": 0.07208,
+            "weighted_slope_arc": 0.05371,
+            "weighted_r_ctx": 0.12519
+          },
+          "WREN_Core_ChemNorm": {
+            "mae": 0.04163,
+            "pds": 0.66494,
+            "des": 0.09777,
+            "overall_vcc": 0.06587,
+            "weighted_slope_arc": 0.03422,
+            "weighted_r_ctx": 0.09905
+          },
+          "Deranged_Sigma_Null": {
+            "mae": 0.040329,
+            "pds": 0.64041,
+            "des": 0.08522,
+            "overall_vcc": 0.0573,
+            "weighted_slope_arc": 0.01683,
+            "weighted_r_ctx": 0.04883
+          },
+          "Deranged_FullContext_Null": {
+            "mae": 0.040301,
+            "pds": 0.63877,
+            "des": 0.08343,
+            "overall_vcc": 0.05583,
+            "weighted_slope_arc": 0.01452,
+            "weighted_r_ctx": 0.04161
+          },
+          "CellGemma_Raw": {
+            "mae": 0.037749,
+            "pds": 0.50034,
+            "des": 0.00454,
+            "overall_vcc": -0.04042,
+            "weighted_slope_arc": 0.00082,
+            "weighted_r_ctx": 0.00361
+          },
+          "CellGemma_NTCUnitMatched": {
+            "mae": 0.036843,
+            "pds": 0.50031,
+            "des": 0.0111,
+            "overall_vcc": -0.0296,
+            "weighted_slope_arc": 0.00077,
+            "weighted_r_ctx": 0.00369
+          }
+        },
+        "bootstrap_ci95": {
+          "vs_CellGemma_Raw": {
+            "mae_gain": {
+              "diff": -0.00388,
+              "ci95_lo": -0.00448,
+              "ci95_hi": -0.00332,
+              "p_positive": 0.0
+            },
+            "pds_gain": {
+              "diff": 0.16461,
+              "ci95_lo": 0.14737,
+              "ci95_hi": 0.18327,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.09323,
+              "ci95_lo": 0.08382,
+              "ci95_hi": 0.10322,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.10629,
+              "ci95_lo": 0.09128,
+              "ci95_hi": 0.12227,
+              "p_positive": 1.0
+            }
+          },
+          "vs_CellGemma_NTCUnitMatched": {
+            "mae_gain": {
+              "diff": -0.00479,
+              "ci95_lo": -0.00538,
+              "ci95_hi": -0.00423,
+              "p_positive": 0.0
+            },
+            "pds_gain": {
+              "diff": 0.16464,
+              "ci95_lo": 0.14724,
+              "ci95_hi": 0.18342,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.08667,
+              "ci95_lo": 0.07595,
+              "ci95_hi": 0.09766,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.09547,
+              "ci95_lo": 0.0802,
+              "ci95_hi": 0.11196,
+              "p_positive": 1.0
+            }
+          },
+          "vs_CellularAI_Public": {
+            "mae_gain": {
+              "diff": -0.00625,
+              "ci95_lo": -0.00684,
+              "ci95_hi": -0.0057,
+              "p_positive": 0.0
+            },
+            "pds_gain": {
+              "diff": 0.12201,
+              "ci95_lo": 0.10624,
+              "ci95_hi": 0.1394,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": -0.12023,
+              "ci95_lo": -0.14438,
+              "ci95_hi": -0.09643,
+              "p_positive": 0.0
+            },
+            "vcc_gain": {
+              "diff": -0.02002,
+              "ci95_lo": -0.03702,
+              "ci95_hi": -0.00211,
+              "p_positive": 0.0128
+            }
+          },
+          "vs_SimpleRefMean": {
+            "mae_gain": {
+              "diff": 0.00272,
+              "ci95_lo": 0.00242,
+              "ci95_hi": 0.003,
+              "p_positive": 1.0
+            },
+            "pds_gain": {
+              "diff": -0.02445,
+              "ci95_lo": -0.03088,
+              "ci95_hi": -0.01808,
+              "p_positive": 0.0
+            },
+            "des_gain": {
+              "diff": 0.00516,
+              "ci95_lo": 0.0006,
+              "ci95_hi": 0.00922,
+              "p_positive": 0.9857
+            },
+            "vcc_gain": {
+              "diff": 0.01107,
+              "ci95_lo": 0.00494,
+              "ci95_hi": 0.01701,
+              "p_positive": 0.9999
+            }
+          },
+          "vs_WREN_Core_RawTrace": {
+            "mae_gain": {
+              "diff": -0.00067,
+              "ci95_lo": -0.00076,
+              "ci95_hi": -0.00058,
+              "p_positive": 0.0
+            },
+            "pds_gain": {
+              "diff": 0.00986,
+              "ci95_lo": 0.00838,
+              "ci95_hi": 0.0114,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": -0.01824,
+              "ci95_lo": -0.02509,
+              "ci95_hi": -0.01202,
+              "p_positive": 0.0
+            },
+            "vcc_gain": {
+              "diff": -0.00621,
+              "ci95_lo": -0.00905,
+              "ci95_hi": -0.00353,
+              "p_positive": 0.0
+            }
+          },
+          "vs_Deranged_Sigma_Null": {
+            "mae_gain": {
+              "diff": -0.0013,
+              "ci95_lo": -0.00152,
+              "ci95_hi": -0.00109,
+              "p_positive": 0.0
+            },
+            "pds_gain": {
+              "diff": 0.02453,
+              "ci95_lo": 0.01815,
+              "ci95_hi": 0.0314,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.01255,
+              "ci95_lo": 0.0085,
+              "ci95_hi": 0.01699,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.00857,
+              "ci95_lo": 0.00264,
+              "ci95_hi": 0.01486,
+              "p_positive": 0.998
+            }
+          },
+          "vs_Deranged_FullContext_Null": {
+            "mae_gain": {
+              "diff": -0.00133,
+              "ci95_lo": -0.00157,
+              "ci95_hi": -0.0011,
+              "p_positive": 0.0
+            },
+            "pds_gain": {
+              "diff": 0.02617,
+              "ci95_lo": 0.01972,
+              "ci95_hi": 0.03322,
+              "p_positive": 1.0
+            },
+            "des_gain": {
+              "diff": 0.01434,
+              "ci95_lo": 0.00961,
+              "ci95_hi": 0.01955,
+              "p_positive": 1.0
+            },
+            "vcc_gain": {
+              "diff": 0.01004,
+              "ci95_lo": 0.00375,
+              "ci95_hi": 0.0166,
+              "p_positive": 0.9993
+            }
+          }
+        }
+      },
+      "per_line": {
+        "K562": {
+          "n_eval": 1169,
+          "n_genes": 5707,
+          "models": {
+            "NoChange": {
+              "mae": 0.042881818209438004,
+              "pds": 0.5,
+              "des": 0.03165098374679213,
+              "slope_calib": 0.0,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.0
+            },
+            "SimpleRefMean": {
+              "mae": 0.0509954978997855,
+              "pds": 0.7506305881387909,
+              "des": 0.21825432618402038,
+              "slope_calib": 0.38515,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.16825
+            },
+            "CellularAI_Public": {
+              "mae": 0.0409315220825799,
+              "pds": 0.5616584834245404,
+              "des": 0.16994622064018985,
+              "slope_calib": 1.03653,
+              "slope_arc": 0.04263,
+              "r_ctx": 0.15619,
+              "overall_vcc": 0.10387
+            },
+            "WREN_Core_Ablation_a0_v2": {
+              "mae": 0.045256983476851406,
+              "pds": 0.6932719687825915,
+              "des": 0.18776839570818243,
+              "slope_calib": 0.52342,
+              "slope_arc": 0.02859,
+              "r_ctx": 0.10084,
+              "overall_vcc": 0.16413
+            },
+            "WREN_Core_RawTrace": {
+              "mae": 0.042691980535223786,
+              "pds": 0.6773227029307335,
+              "des": 0.21334722472883805,
+              "slope_calib": 0.63822,
+              "slope_arc": 0.05439,
+              "r_ctx": 0.19212,
+              "overall_vcc": 0.18224
+            },
+            "WREN_Core_ChemNorm": {
+              "mae": 0.0443768975187586,
+              "pds": 0.7060953923854835,
+              "des": 0.19799138186273557,
+              "slope_calib": 0.56691,
+              "slope_arc": 0.05719,
+              "r_ctx": 0.1804,
+              "overall_vcc": 0.18303
+            },
+            "Deranged_Sigma_Null": {
+              "mae": 0.04522541042665203,
+              "pds": 0.6860081207448117,
+              "des": 0.18340021040614662,
+              "slope_calib": 0.5345,
+              "slope_arc": 0.02654,
+              "r_ctx": 0.09471,
+              "overall_vcc": 0.15802
+            },
+            "Deranged_FullContext_Null": {
+              "mae": 0.04687906148499275,
+              "pds": 0.6812241466187,
+              "des": 0.1770944618954091,
+              "slope_calib": 0.47607,
+              "slope_arc": 0.01245,
+              "r_ctx": 0.0394,
+              "overall_vcc": 0.13981
+            },
+            "CellGemma_Raw__k562": {
+              "mae": 0.04801188632663567,
+              "pds": 0.49888896375546354,
+              "des": 0.05625752971204879,
+              "slope_calib": -0.0483,
+              "slope_arc": -0.00294,
+              "r_ctx": -0.01023,
+              "overall_vcc": -0.03215
+            },
+            "CellGemma_UnitMatched__k562": {
+              "mae": 0.04474683746136789,
+              "pds": 0.49946755217549255,
+              "des": 0.05958222623773385,
+              "slope_calib": -0.04841,
+              "slope_arc": -0.00226,
+              "r_ctx": -0.0088,
+              "overall_vcc": -0.00524
+            },
+            "CellGemma_Raw": {
+              "mae": 0.04801188632663567,
+              "pds": 0.49888896375546354,
+              "des": 0.05625752971204879,
+              "slope_calib": -0.0483,
+              "slope_arc": -0.00294,
+              "r_ctx": -0.01023,
+              "overall_vcc": -0.03215,
+              "chosen_decoder": "k562"
+            },
+            "CellGemma_NTCUnitMatched": {
+              "mae": 0.04474683746136789,
+              "pds": 0.49946755217549255,
+              "des": 0.05958222623773385,
+              "slope_calib": -0.04841,
+              "slope_arc": -0.00226,
+              "r_ctx": -0.0088,
+              "overall_vcc": -0.00524,
+              "chosen_decoder": "k562"
+            }
+          }
+        },
+        "RPE1": {
+          "n_eval": 1237,
+          "n_genes": 5707,
+          "models": {
+            "NoChange": {
+              "mae": 0.06338695315472495,
+              "pds": 0.5,
+              "des": 0.00889248181083266,
+              "slope_calib": 0.0,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.0
+            },
+            "SimpleRefMean": {
+              "mae": 0.061564454890408814,
+              "pds": 0.5853543519267044,
+              "des": 0.16410862033061527,
+              "slope_calib": 0.65797,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.11869
+            },
+            "CellularAI_Public": {
+              "mae": 0.060745649287851124,
+              "pds": 0.5202003751638399,
+              "des": 0.0772945502382411,
+              "slope_calib": 1.4524,
+              "slope_arc": 0.01676,
+              "r_ctx": 0.09985,
+              "overall_vcc": 0.05036
+            },
+            "WREN_Core_Ablation_a0_v2": {
+              "mae": 0.05813871849906269,
+              "pds": 0.5558762587217743,
+              "des": 0.13474251044504854,
+              "slope_calib": 0.98067,
+              "slope_arc": 0.03134,
+              "r_ctx": 0.18214,
+              "overall_vcc": 0.10718
+            },
+            "WREN_Core_RawTrace": {
+              "mae": 0.05738351815391605,
+              "pds": 0.5520539827801367,
+              "des": 0.141956469857363,
+              "slope_calib": 1.04924,
+              "slope_arc": 0.04547,
+              "r_ctx": 0.22324,
+              "overall_vcc": 0.11103
+            },
+            "WREN_Core_ChemNorm": {
+              "mae": 0.057353061566480706,
+              "pds": 0.5563125109553596,
+              "des": 0.13465799698104908,
+              "slope_calib": 1.03348,
+              "slope_arc": 0.0392,
+              "r_ctx": 0.22035,
+              "overall_vcc": 0.11157
+            },
+            "Deranged_Sigma_Null": {
+              "mae": 0.057718804348570275,
+              "pds": 0.5564230456292366,
+              "des": 0.13540781642584732,
+              "slope_calib": 1.00421,
+              "slope_arc": 0.03672,
+              "r_ctx": 0.20484,
+              "overall_vcc": 0.10997
+            },
+            "Deranged_FullContext_Null": {
+              "mae": 0.057796025104499736,
+              "pds": 0.5579110123929646,
+              "des": 0.13777184843358298,
+              "slope_calib": 0.96984,
+              "slope_arc": 0.03847,
+              "r_ctx": 0.20058,
+              "overall_vcc": 0.11135
+            },
+            "CellGemma_Raw__rpe1": {
+              "mae": 0.06373897959767282,
+              "pds": 0.509084772900299,
+              "des": 0.24728623195683175,
+              "slope_calib": 0.2779,
+              "slope_arc": 0.01101,
+              "r_ctx": 0.04869,
+              "overall_vcc": 0.08438
+            },
+            "CellGemma_UnitMatched__rpe1": {
+              "mae": 0.059084108106456076,
+              "pds": 0.5060983745516479,
+              "des": 0.20452162054847467,
+              "slope_calib": 0.31129,
+              "slope_arc": 0.00854,
+              "r_ctx": 0.04531,
+              "overall_vcc": 0.09249
+            },
+            "CellGemma_Raw": {
+              "mae": 0.06373897959767282,
+              "pds": 0.509084772900299,
+              "des": 0.24728623195683175,
+              "slope_calib": 0.2779,
+              "slope_arc": 0.01101,
+              "r_ctx": 0.04869,
+              "overall_vcc": 0.08438,
+              "chosen_decoder": "rpe1"
+            },
+            "CellGemma_NTCUnitMatched": {
+              "mae": 0.059084108106456076,
+              "pds": 0.5060983745516479,
+              "des": 0.20452162054847467,
+              "slope_calib": 0.31129,
+              "slope_arc": 0.00854,
+              "r_ctx": 0.04531,
+              "overall_vcc": 0.09249,
+              "chosen_decoder": "rpe1"
+            }
+          }
+        },
+        "HepG2": {
+          "n_eval": 1106,
+          "n_genes": 5707,
+          "models": {
+            "NoChange": {
+              "mae": 0.05841354655832871,
+              "pds": 0.5,
+              "des": 0.05877034358047016,
+              "slope_calib": 0.0,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.0
+            },
+            "SimpleRefMean": {
+              "mae": 0.05825969040978796,
+              "pds": 0.6979609370525232,
+              "des": 0.2607193800998409,
+              "slope_calib": 0.5365,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.20437
+            },
+            "CellularAI_Public": {
+              "mae": 0.05517500037920729,
+              "pds": 0.5537127801461382,
+              "des": 0.2145174491709124,
+              "slope_calib": 1.13465,
+              "slope_arc": 0.02597,
+              "r_ctx": 0.11821,
+              "overall_vcc": 0.10945
+            },
+            "WREN_Core_Ablation_a0_v2": {
+              "mae": 0.0548171889781261,
+              "pds": 0.6422377324834511,
+              "des": 0.24767945029249722,
+              "slope_calib": 0.72542,
+              "slope_arc": 0.02172,
+              "r_ctx": 0.10521,
+              "overall_vcc": 0.18225
+            },
+            "WREN_Core_RawTrace": {
+              "mae": 0.05428608900725928,
+              "pds": 0.640051385695466,
+              "des": 0.2801199234593356,
+              "slope_calib": 0.76535,
+              "slope_arc": 0.03603,
+              "r_ctx": 0.15103,
+              "overall_vcc": 0.19531
+            },
+            "WREN_Core_ChemNorm": {
+              "mae": 0.0547620079787686,
+              "pds": 0.6544369256953024,
+              "des": 0.2550476812141711,
+              "slope_calib": 0.72063,
+              "slope_arc": 0.02954,
+              "r_ctx": 0.12915,
+              "overall_vcc": 0.19331
+            },
+            "Deranged_Sigma_Null": {
+              "mae": 0.054781273053207374,
+              "pds": 0.6287015292972106,
+              "des": 0.2449640009175883,
+              "slope_calib": 0.75056,
+              "slope_arc": 0.02035,
+              "r_ctx": 0.10039,
+              "overall_vcc": 0.17247
+            },
+            "Deranged_FullContext_Null": {
+              "mae": 0.0550012339656211,
+              "pds": 0.6232553001726494,
+              "des": 0.24203201250593231,
+              "slope_calib": 0.74135,
+              "slope_arc": 0.0182,
+              "r_ctx": 0.0867,
+              "overall_vcc": 0.16654
+            },
+            "CellGemma_Raw__hepg2": {
+              "mae": 0.06724790855289886,
+              "pds": 0.5053423121926472,
+              "des": 0.1429560916976808,
+              "slope_calib": 0.06298,
+              "slope_arc": 0.00519,
+              "r_ctx": 0.01553,
+              "overall_vcc": -0.01704
+            },
+            "CellGemma_UnitMatched__hepg2": {
+              "mae": 0.060511841811967476,
+              "pds": 0.5040453961526188,
+              "des": 0.1318072557923803,
+              "slope_calib": 0.06973,
+              "slope_arc": 0.00415,
+              "r_ctx": 0.01472,
+              "overall_vcc": 0.01659
+            },
+            "CellGemma_Raw": {
+              "mae": 0.06724790855289886,
+              "pds": 0.5053423121926472,
+              "des": 0.1429560916976808,
+              "slope_calib": 0.06298,
+              "slope_arc": 0.00519,
+              "r_ctx": 0.01553,
+              "overall_vcc": -0.01704,
+              "chosen_decoder": "hepg2"
+            },
+            "CellGemma_NTCUnitMatched": {
+              "mae": 0.060511841811967476,
+              "pds": 0.5040453961526188,
+              "des": 0.1318072557923803,
+              "slope_calib": 0.06973,
+              "slope_arc": 0.00415,
+              "r_ctx": 0.01472,
+              "overall_vcc": 0.01659,
+              "chosen_decoder": "hepg2"
+            }
+          }
+        },
+        "Jurkat": {
+          "n_eval": 1259,
+          "n_genes": 5707,
+          "models": {
+            "NoChange": {
+              "mae": 0.052341882360325956,
+              "pds": 0.5,
+              "des": 0.024622716441620333,
+              "slope_calib": 0.0,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.0
+            },
+            "SimpleRefMean": {
+              "mae": 0.055063766888458494,
+              "pds": 0.6644389331629439,
+              "des": 0.1645167016095682,
+              "slope_calib": 0.47754,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.1401
+            },
+            "CellularAI_Public": {
+              "mae": 0.05046873726341544,
+              "pds": 0.5351819838340419,
+              "des": 0.10262045086756635,
+              "slope_calib": 1.22521,
+              "slope_arc": 0.02381,
+              "r_ctx": 0.1214,
+              "overall_vcc": 0.06204
+            },
+            "WREN_Core_Ablation_a0_v2": {
+              "mae": 0.05122157802546416,
+              "pds": 0.610489688866552,
+              "des": 0.16343023203893187,
+              "slope_calib": 0.65783,
+              "slope_arc": 0.02533,
+              "r_ctx": 0.10627,
+              "overall_vcc": 0.12823
+            },
+            "WREN_Core_RawTrace": {
+              "mae": 0.049937228634085486,
+              "pds": 0.6127670912514158,
+              "des": 0.16319537590232008,
+              "slope_calib": 0.76137,
+              "slope_arc": 0.04644,
+              "r_ctx": 0.18508,
+              "overall_vcc": 0.13785
+            },
+            "WREN_Core_ChemNorm": {
+              "mae": 0.05015705879361833,
+              "pds": 0.6155729621131668,
+              "des": 0.16603247086017806,
+              "slope_calib": 0.73465,
+              "slope_arc": 0.04477,
+              "r_ctx": 0.17526,
+              "overall_vcc": 0.13929
+            },
+            "Deranged_Sigma_Null": {
+              "mae": 0.05088691052446817,
+              "pds": 0.6161506785484733,
+              "des": 0.16444718720550267,
+              "slope_calib": 0.67919,
+              "slope_arc": 0.04447,
+              "r_ctx": 0.15217,
+              "overall_vcc": 0.13448
+            },
+            "Deranged_FullContext_Null": {
+              "mae": 0.05104683310318838,
+              "pds": 0.6139446225649094,
+              "des": 0.16576465157568554,
+              "slope_calib": 0.66414,
+              "slope_arc": 0.04077,
+              "r_ctx": 0.13913,
+              "overall_vcc": 0.13245
+            },
+            "CellGemma_Raw__jurkat": {
+              "mae": 0.05430314832266264,
+              "pds": 0.5065158837293585,
+              "des": 0.08072518500257829,
+              "slope_calib": 0.27223,
+              "slope_arc": 0.01123,
+              "r_ctx": 0.04733,
+              "overall_vcc": 0.01103
+            },
+            "CellGemma_UnitMatched__jurkat": {
+              "mae": 0.05212681788569132,
+              "pds": 0.5046627714478016,
+              "des": 0.07522903510358314,
+              "slope_calib": 0.29257,
+              "slope_arc": 0.00923,
+              "r_ctx": 0.04441,
+              "overall_vcc": 0.02177
+            },
+            "CellGemma_Raw": {
+              "mae": 0.05430314832266264,
+              "pds": 0.5065158837293585,
+              "des": 0.08072518500257829,
+              "slope_calib": 0.27223,
+              "slope_arc": 0.01123,
+              "r_ctx": 0.04733,
+              "overall_vcc": 0.01103,
+              "chosen_decoder": "jurkat"
+            },
+            "CellGemma_NTCUnitMatched": {
+              "mae": 0.05212681788569132,
+              "pds": 0.5046627714478016,
+              "des": 0.07522903510358314,
+              "slope_calib": 0.29257,
+              "slope_arc": 0.00923,
+              "r_ctx": 0.04441,
+              "overall_vcc": 0.02177,
+              "chosen_decoder": "jurkat"
+            }
+          }
+        },
+        "HCT116": {
+          "n_eval": 672,
+          "n_genes": 5707,
+          "models": {
+            "NoChange": {
+              "mae": 0.035658010892250236,
+              "pds": 0.5,
+              "des": 0.052083333333333336,
+              "slope_calib": 0.0,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.0
+            },
+            "SimpleRefMean": {
+              "mae": 0.04459690766337195,
+              "pds": 0.6980208998651621,
+              "des": 0.0865527470847755,
+              "slope_calib": 0.3134,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.06057
+            },
+            "CellularAI_Public": {
+              "mae": 0.0352191567839591,
+              "pds": 0.5394023667589242,
+              "des": 0.21219087881157228,
+              "slope_calib": 0.78792,
+              "slope_arc": 0.00912,
+              "r_ctx": 0.03954,
+              "overall_vcc": 0.08667
+            },
+            "WREN_Core_Ablation_a0_v2": {
+              "mae": 0.04065906846523023,
+              "pds": 0.6703991022638564,
+              "des": 0.09222326901533211,
+              "slope_calib": 0.38915,
+              "slope_arc": 0.0168,
+              "r_ctx": 0.08785,
+              "overall_vcc": 0.08096
+            },
+            "WREN_Core_RawTrace": {
+              "mae": 0.04130261951877819,
+              "pds": 0.6613729508196722,
+              "des": 0.1097466793245169,
+              "slope_calib": 0.38486,
+              "slope_arc": 0.05227,
+              "r_ctx": 0.12157,
+              "overall_vcc": 0.07509
+            },
+            "WREN_Core_ChemNorm": {
+              "mae": 0.041883611104174226,
+              "pds": 0.671117646015187,
+              "des": 0.09260202974163201,
+              "slope_calib": 0.37737,
+              "slope_arc": 0.03097,
+              "r_ctx": 0.09411,
+              "overall_vcc": 0.07013
+            },
+            "Deranged_Sigma_Null": {
+              "mae": 0.04062296270273825,
+              "pds": 0.6462303065786672,
+              "des": 0.07967582456582017,
+              "slope_calib": 0.38854,
+              "slope_arc": 0.0161,
+              "r_ctx": 0.04651,
+              "overall_vcc": 0.06078
+            },
+            "Deranged_FullContext_Null": {
+              "mae": 0.04058659487282677,
+              "pds": 0.6448153963522816,
+              "des": 0.07992135262476176,
+              "slope_calib": 0.38861,
+              "slope_arc": 0.01523,
+              "r_ctx": 0.0436,
+              "overall_vcc": 0.06026
+            },
+            "CellGemma_Raw__k562": {
+              "mae": 0.0466369436551777,
+              "pds": 0.5001641118444398,
+              "des": 0.02206135034274778,
+              "slope_calib": 0.00434,
+              "slope_arc": 0.00063,
+              "r_ctx": 0.00181,
+              "overall_vcc": -0.11308
+            },
+            "CellGemma_UnitMatched__k562": {
+              "mae": 0.043313326278833934,
+              "pds": 0.500137499112909,
+              "des": 0.028192709185644767,
+              "slope_calib": 0.00499,
+              "slope_arc": 0.00058,
+              "r_ctx": 0.00181,
+              "overall_vcc": -0.07987
+            },
+            "CellGemma_Raw__vcc": {
+              "mae": 0.03787610405375769,
+              "pds": 0.5003925377900788,
+              "des": 0.004749165711457181,
+              "slope_calib": 0.0284,
+              "slope_arc": 0.00101,
+              "r_ctx": 0.00445,
+              "overall_vcc": -0.03712
+            },
+            "CellGemma_UnitMatched__vcc": {
+              "mae": 0.036991281727359035,
+              "pds": 0.5004413277978852,
+              "des": 0.005857470148804338,
+              "slope_calib": 0.03152,
+              "slope_arc": 0.00095,
+              "r_ctx": 0.00454,
+              "overall_vcc": -0.02842
+            },
+            "CellGemma_Raw": {
+              "mae": 0.03787610405375769,
+              "pds": 0.5003925377900788,
+              "des": 0.004749165711457181,
+              "slope_calib": 0.0284,
+              "slope_arc": 0.00101,
+              "r_ctx": 0.00445,
+              "overall_vcc": -0.03712,
+              "chosen_decoder": "vcc"
+            },
+            "CellGemma_NTCUnitMatched": {
+              "mae": 0.036991281727359035,
+              "pds": 0.5004413277978852,
+              "des": 0.005857470148804338,
+              "slope_calib": 0.03152,
+              "slope_arc": 0.00095,
+              "r_ctx": 0.00454,
+              "overall_vcc": -0.02842,
+              "chosen_decoder": "vcc"
+            }
+          }
+        },
+        "HEK293T": {
+          "n_eval": 74,
+          "n_genes": 5707,
+          "models": {
+            "NoChange": {
+              "mae": 0.03382121467610803,
+              "pds": 0.5,
+              "des": 0.12162162162162163,
+              "slope_calib": 0.0,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.0
+            },
+            "SimpleRefMean": {
+              "mae": 0.0420947645715734,
+              "pds": 0.6110699740836727,
+              "des": 0.14761520972218653,
+              "slope_calib": 0.2518,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.00237
+            },
+            "CellularAI_Public": {
+              "mae": 0.03679528939531902,
+              "pds": 0.5749722325064791,
+              "des": 0.2708033917607164,
+              "slope_calib": 0.33088,
+              "slope_arc": 0.03392,
+              "r_ctx": 0.06918,
+              "overall_vcc": 0.07728
+            },
+            "WREN_Core_Ablation_a0_v2": {
+              "mae": 0.0385440454321517,
+              "pds": 0.600333209922251,
+              "des": 0.14842664240020448,
+              "slope_calib": 0.3263,
+              "slope_arc": 0.01656,
+              "r_ctx": 0.08954,
+              "overall_vcc": 0.03051
+            },
+            "WREN_Core_RawTrace": {
+              "mae": 0.0378215671614379,
+              "pds": 0.5979266938171047,
+              "des": 0.17288150980994393,
+              "slope_calib": 0.38201,
+              "slope_arc": 0.06676,
+              "r_ctx": 0.15805,
+              "overall_vcc": 0.04531
+            },
+            "WREN_Core_ChemNorm": {
+              "mae": 0.03933040152769103,
+              "pds": 0.6088485746019993,
+              "des": 0.14473584130122277,
+              "slope_calib": 0.33931,
+              "slope_arc": 0.06372,
+              "r_ctx": 0.14387,
+              "overall_vcc": 0.02704
+            },
+            "Deranged_Sigma_Null": {
+              "mae": 0.037659895135216954,
+              "pds": 0.5875601629026287,
+              "des": 0.13561392832368832,
+              "slope_calib": 0.33309,
+              "slope_arc": 0.02342,
+              "r_ctx": 0.06986,
+              "overall_vcc": 0.02585
+            },
+            "Deranged_FullContext_Null": {
+              "mae": 0.037712017903649156,
+              "pds": 0.583857830433173,
+              "des": 0.11529852471551841,
+              "slope_calib": 0.32259,
+              "slope_arc": 0.00809,
+              "r_ctx": 0.02358,
+              "overall_vcc": 0.01516
+            },
+            "CellGemma_Raw__k562": {
+              "mae": 0.046709944988728616,
+              "pds": 0.5005553498704184,
+              "des": 0.012392870404800414,
+              "slope_calib": -0.00516,
+              "slope_arc": 0.00073,
+              "r_ctx": 0.00219,
+              "overall_vcc": -0.16811
+            },
+            "CellGemma_UnitMatched__k562": {
+              "mae": 0.0425625327220671,
+              "pds": 0.4994446501295817,
+              "des": 0.01855993301920397,
+              "slope_calib": -0.00656,
+              "slope_arc": 0.00063,
+              "r_ctx": 0.00208,
+              "overall_vcc": -0.12563
+            },
+            "CellGemma_Raw__vcc": {
+              "mae": 0.0365958183329272,
+              "pds": 0.49981488337652724,
+              "des": 0.0026446345653381113,
+              "slope_calib": -0.02365,
+              "slope_arc": -0.00093,
+              "r_ctx": -0.00398,
+              "overall_vcc": -0.07262
+            },
+            "CellGemma_UnitMatched__vcc": {
+              "mae": 0.03549201016994215,
+              "pds": 0.4990744168826361,
+              "des": 0.05875216961399004,
+              "slope_calib": -0.02709,
+              "slope_arc": -0.00085,
+              "r_ctx": -0.00398,
+              "overall_vcc": -0.04094
+            },
+            "CellGemma_Raw": {
+              "mae": 0.0365958183329272,
+              "pds": 0.49981488337652724,
+              "des": 0.0026446345653381113,
+              "slope_calib": -0.02365,
+              "slope_arc": -0.00093,
+              "r_ctx": -0.00398,
+              "overall_vcc": -0.07262,
+              "chosen_decoder": "vcc"
+            },
+            "CellGemma_NTCUnitMatched": {
+              "mae": 0.03549201016994215,
+              "pds": 0.4990744168826361,
+              "des": 0.05875216961399004,
+              "slope_calib": -0.02709,
+              "slope_arc": -0.00085,
+              "r_ctx": -0.00398,
+              "overall_vcc": -0.04094,
+              "chosen_decoder": "vcc"
+            }
+          }
+        },
+        "H1_hESC": {
+          "n_eval": 61,
+          "n_genes": 6019,
+          "models": {
+            "NoChange": {
+              "mae": 0.03296182964689756,
+              "pds": 0.5,
+              "des": 0.0,
+              "slope_calib": 0.0,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": 0.0
+            },
+            "SimpleRefMean": {
+              "mae": 0.040853908800685186,
+              "pds": 0.5655737704918034,
+              "des": 0.07747391872690677,
+              "slope_calib": 0.40249,
+              "slope_arc": 0.0,
+              "r_ctx": 0.0,
+              "overall_vcc": -0.01027
+            },
+            "CellularAI_Public": {
+              "mae": 0.03826917143024978,
+              "pds": 0.49999999999999994,
+              "des": 0.0130834171442019,
+              "slope_calib": 0.00097,
+              "slope_arc": -0.00343,
+              "r_ctx": -0.00797,
+              "overall_vcc": -0.04931
+            },
+            "WREN_Core_Ablation_a0_v2": {
+              "mae": 0.03701942853249655,
+              "pds": 0.5445355191256831,
+              "des": 0.047491820220052,
+              "slope_calib": 0.55836,
+              "slope_arc": 0.01528,
+              "r_ctx": 0.08391,
+              "overall_vcc": 0.00449
+            },
+            "WREN_Core_RawTrace": {
+              "mae": 0.034087401954736425,
+              "pds": 0.5207650273224044,
+              "des": 0.02276580755627158,
+              "slope_calib": 0.75472,
+              "slope_arc": 0.02386,
+              "r_ctx": 0.11002,
+              "overall_vcc": 0.01005
+            },
+            "WREN_Core_ChemNorm": {
+              "mae": 0.03694822909844764,
+              "pds": 0.5478142076502733,
+              "des": 0.047981842503478256,
+              "slope_calib": 0.5511,
+              "slope_arc": 0.02867,
+              "r_ctx": 0.10579,
+              "overall_vcc": 0.00756
+            },
+            "Deranged_Sigma_Null": {
+              "mae": 0.03675840097732831,
+              "pds": 0.5510928961748636,
+              "des": 0.05289736633265519,
+              "slope_calib": 0.57473,
+              "slope_arc": 0.02717,
+              "r_ctx": 0.12346,
+              "overall_vcc": 0.0133
+            },
+            "Deranged_FullContext_Null": {
+              "mae": 0.03700034763874808,
+              "pds": 0.551912568306011,
+              "des": 0.05435502648539585,
+              "slope_calib": 0.51776,
+              "slope_arc": 0.01755,
+              "r_ctx": 0.08954,
+              "overall_vcc": 0.01189
+            },
+            "CellGemma_Raw__vcc": {
+              "mae": 0.033181759887340456,
+              "pds": 0.5051912568306011,
+              "des": 0.007833467611274894,
+              "slope_calib": 0.69722,
+              "slope_arc": 0.01068,
+              "r_ctx": 0.07269,
+              "overall_vcc": 0.00385
+            },
+            "CellGemma_UnitMatched__vcc": {
+              "mae": 0.032543190677038286,
+              "pds": 0.5032786885245901,
+              "des": 0.003615671381703062,
+              "slope_calib": 0.82539,
+              "slope_arc": 0.00984,
+              "r_ctx": 0.07722,
+              "overall_vcc": 0.00762
+            },
+            "CellGemma_Raw": {
+              "mae": 0.033181759887340456,
+              "pds": 0.5051912568306011,
+              "des": 0.007833467611274894,
+              "slope_calib": 0.69722,
+              "slope_arc": 0.01068,
+              "r_ctx": 0.07269,
+              "overall_vcc": 0.00385,
+              "chosen_decoder": "vcc"
+            },
+            "CellGemma_NTCUnitMatched": {
+              "mae": 0.032543190677038286,
+              "pds": 0.5032786885245901,
+              "des": 0.003615671381703062,
+              "slope_calib": 0.82539,
+              "slope_arc": 0.00984,
+              "r_ctx": 0.07722,
+              "overall_vcc": 0.00762,
+              "chosen_decoder": "vcc"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+WREN-Core v1.0.0 Public IP Prior-Art Commitment
+================================================
+
+Release:            wren-core v1.0.0 (Apache-2.0)
+Date (UTC):         2026-12-07
+Frozen Operator:    wren_core.py
+Operator SHA-256:   8659bf583df6e7cbdcfe94ffcd1636ec9cb52bc835817c0fbd2c650f19395de1
+
+Sealed Candidate Set (kept strictly offline & private):
+  File:             top30_sealed_private.json
+  SHA-256:          b382acbef9c69cfbf209c2597cd891aee3d6f0bad2f8aaecfd2b5b1464a84402
+
+Verification Instructions:
+  1. Verify timestamp proof:
+     ots verify top30_sealed_sha256.txt.ots
+  2. Verify any future disclosure of top30_sealed_private.json against:
+     sha256sum top30_sealed_private.json
+     Expected: b382acbef9c69cfbf209c2597cd891aee3d6f0bad2f8aaecfd2b5b1464a84402

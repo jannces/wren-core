@@ -1,0 +1,1828 @@
+{
+  "elapsed_sec": 1018.8,
+  "frozen_wren_core_sha256": "8659bf583df6e7cbdcfe94ffcd1636ec9cb52bc835817c0fbd2c650f19395de1",
+  "pie_tahoe100m_audit": {
+    "n_rows_total": 56827,
+    "n_genes": 18151,
+    "n_contexts": 50,
+    "n_perts_with_doses": 1137,
+    "n_unique_normalized_drugs": 361,
+    "n_mapped_cell_lines": 50,
+    "all_drugcomb": {
+      "both_drugs_rows": 38868,
+      "both_drugs_unique_pairs": 1666,
+      "both_drugs_and_exact_cell_rows": 6340,
+      "both_drugs_and_exact_cell_pairs": 555,
+      "exact_cell_lines_matched": 17
+    },
+    "nci_almanac": {
+      "both_drugs_rows": 26822,
+      "both_drugs_unique_pairs": 436,
+      "both_drugs_and_exact_cell_rows": 4799,
+      "both_drugs_and_exact_cell_pairs": 436,
+      "exact_cell_lines_matched": 11
+    },
+    "compact_slice_est_mb_delta_p_only": 2797.6,
+    "n_ctx_ids_len": 56827
+  },
+  "disjoint_drug_cluster_sizes": {
+    "cluster_0": 9,
+    "cluster_1": 9,
+    "cluster_2": 8
+  },
+  "cv_benchmarks": {
+    "pair_consensus_held_out_pair_5fold": {
+      "n_rows_evaluated": 99,
+      "n_unique_pairs": 99,
+      "targets": {
+        "css_ri": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": 0.8096,
+              "rho": 0.6937,
+              "r2": 0.5617,
+              "rmse": 16.6838
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": 0.6273,
+              "rho": 0.6967,
+              "r2": -0.4259,
+              "rmse": 30.0923
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.1892,
+              "rho": 0.1692,
+              "r2": 0.0101,
+              "rmse": 25.0727
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.1339,
+              "rho": 0.1284,
+              "r2": -0.0118,
+              "rmse": 25.3483
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.6821,
+              "rho": 0.647,
+              "r2": 0.408,
+              "rmse": 19.3901
+            },
+            "Deranged_DrugPair_Null": {
+              "r": -0.1178,
+              "rho": 0.0274,
+              "r2": -0.166,
+              "rmse": 27.211,
+              "mean_r_20seeds": -0.0252
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": -0.0552,
+              "ci95_lo": -0.1654,
+              "ci95_hi": 0.0486,
+              "p_positive": 0.1535
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": 0.2518,
+              "ci95_lo": -0.0716,
+              "ci95_hi": 0.5699,
+              "p_positive": 0.9313
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": -0.4933,
+              "ci95_lo": -0.7742,
+              "ci95_hi": -0.3143,
+              "p_positive": 0.0
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": -0.1275,
+              "ci95_lo": -0.173,
+              "ci95_hi": -0.0451,
+              "p_positive": 0.0008
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.0548,
+              "ci95_lo": -0.0999,
+              "ci95_hi": 0.1289,
+              "p_positive": 0.6788
+            }
+          }
+        },
+        "synergy_bliss": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": 0.196,
+              "rho": 0.2929,
+              "r2": 0.0273,
+              "rmse": 19.2618
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": -0.1732,
+              "rho": -0.0889,
+              "r2": -0.017,
+              "rmse": 19.6961
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.2569,
+              "rho": 0.2155,
+              "r2": 0.0574,
+              "rmse": 18.9614
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.2561,
+              "rho": 0.2313,
+              "r2": 0.0499,
+              "rmse": 19.0376
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.5665,
+              "rho": 0.4234,
+              "r2": 0.3128,
+              "rmse": 16.19
+            },
+            "Deranged_DrugPair_Null": {
+              "r": -0.0906,
+              "rho": -0.048,
+              "r2": -0.2034,
+              "rmse": 21.4251,
+              "mean_r_20seeds": -0.0041
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": -0.0007,
+              "ci95_lo": -0.0873,
+              "ci95_hi": 0.0829,
+              "p_positive": 0.5176
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": 0.3468,
+              "ci95_lo": 0.1011,
+              "ci95_hi": 0.5892,
+              "p_positive": 0.9955
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": 0.4293,
+              "ci95_lo": 0.2206,
+              "ci95_hi": 0.6562,
+              "p_positive": 0.9999
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": 0.3705,
+              "ci95_lo": 0.1572,
+              "ci95_hi": 0.5613,
+              "p_positive": 0.9991
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.7397,
+              "ci95_lo": 0.3956,
+              "ci95_hi": 0.9732,
+              "p_positive": 1.0
+            }
+          }
+        },
+        "synergy_loewe": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": -0.3974,
+              "rho": -0.1492,
+              "r2": -0.073,
+              "rmse": 13.8534
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": -0.2192,
+              "rho": -0.1429,
+              "r2": -0.0274,
+              "rmse": 13.5559
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.174,
+              "rho": 0.2548,
+              "r2": 0.0005,
+              "rmse": 13.3707
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.0024,
+              "rho": 0.0963,
+              "r2": -0.1358,
+              "rmse": 14.2529
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": -0.0083,
+              "rho": 0.042,
+              "r2": -0.106,
+              "rmse": 14.0647
+            },
+            "Deranged_DrugPair_Null": {
+              "r": -0.0117,
+              "rho": -0.0397,
+              "r2": -0.1462,
+              "rmse": 14.3183,
+              "mean_r_20seeds": 0.0153
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": -0.1716,
+              "ci95_lo": -0.2774,
+              "ci95_hi": -0.0604,
+              "p_positive": 0.0028
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": 0.0141,
+              "ci95_lo": -0.176,
+              "ci95_hi": 0.335,
+              "p_positive": 0.5759
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": 0.2216,
+              "ci95_lo": 0.0142,
+              "ci95_hi": 0.5097,
+              "p_positive": 0.9828
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": 0.3891,
+              "ci95_lo": -0.1336,
+              "ci95_hi": 0.6616,
+              "p_positive": 0.8723
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.2109,
+              "ci95_lo": 0.0005,
+              "ci95_hi": 0.512,
+              "p_positive": 0.9752
+            }
+          }
+        },
+        "synergy_zip": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": 0.203,
+              "rho": 0.3399,
+              "r2": 0.0311,
+              "rmse": 20.576
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": -0.1586,
+              "rho": -0.0982,
+              "r2": -0.0142,
+              "rmse": 21.0518
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.3322,
+              "rho": 0.364,
+              "r2": 0.1041,
+              "rmse": 19.7859
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.2914,
+              "rho": 0.2861,
+              "r2": 0.0752,
+              "rmse": 20.1016
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.6081,
+              "rho": 0.4767,
+              "r2": 0.3639,
+              "rmse": 16.6723
+            },
+            "Deranged_DrugPair_Null": {
+              "r": -0.0976,
+              "rho": -0.1119,
+              "r2": -0.2118,
+              "rmse": 23.0113,
+              "mean_r_20seeds": -0.0073
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": -0.0408,
+              "ci95_lo": -0.1034,
+              "ci95_hi": 0.0242,
+              "p_positive": 0.1138
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": 0.389,
+              "ci95_lo": 0.1525,
+              "ci95_hi": 0.6392,
+              "p_positive": 0.9982
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": 0.45,
+              "ci95_lo": 0.2549,
+              "ci95_hi": 0.6836,
+              "p_positive": 1.0
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": 0.4051,
+              "ci95_lo": 0.1932,
+              "ci95_hi": 0.5987,
+              "p_positive": 0.9997
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.7667,
+              "ci95_lo": 0.4308,
+              "ci95_hi": 0.9949,
+              "p_positive": 1.0
+            }
+          }
+        }
+      }
+    },
+    "pair_consensus_disjoint_both_unseen": {
+      "n_rows_evaluated": 50,
+      "n_unique_pairs": 50,
+      "targets": {
+        "css_ri": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": 0.8354,
+              "rho": 0.7671,
+              "r2": 0.6455,
+              "rmse": 16.1246
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": 0.8117,
+              "rho": 0.7874,
+              "r2": 0.5456,
+              "rmse": 18.2541
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.0191,
+              "rho": -0.1659,
+              "r2": -0.3163,
+              "rmse": 31.0698
+            },
+            "WREN_Core_TxOnly": {
+              "r": -0.151,
+              "rho": -0.0631,
+              "r2": -5.3463,
+              "rmse": 68.2208
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.495,
+              "rho": 0.5342,
+              "r2": -0.1289,
+              "rmse": 28.7725
+            },
+            "Deranged_DrugPair_Null": {
+              "r": -0.0124,
+              "rho": -0.0621,
+              "r2": -4.7458,
+              "rmse": 64.9133,
+              "mean_r_20seeds": 0.0327
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": -0.1701,
+              "ci95_lo": -0.3939,
+              "ci95_hi": 0.1813,
+              "p_positive": 0.1953
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": -0.1386,
+              "ci95_lo": -0.5348,
+              "ci95_hi": 0.2426,
+              "p_positive": 0.2571
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": -0.9627,
+              "ci95_lo": -1.1544,
+              "ci95_hi": -0.6665,
+              "p_positive": 0.0
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": -0.3404,
+              "ci95_lo": -0.4811,
+              "ci95_hi": -0.1126,
+              "p_positive": 0.0001
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": -0.3167,
+              "ci95_lo": -0.4448,
+              "ci95_hi": -0.1141,
+              "p_positive": 0.0
+            }
+          }
+        },
+        "synergy_bliss": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": 0.1668,
+              "rho": -0.0028,
+              "r2": -0.0698,
+              "rmse": 16.4963
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": -0.2918,
+              "rho": -0.2864,
+              "r2": -0.2299,
+              "rmse": 17.6875
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.0023,
+              "rho": -0.0151,
+              "r2": -0.0805,
+              "rmse": 16.5781
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.153,
+              "rho": 0.1335,
+              "r2": -0.0349,
+              "rmse": 16.2245
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.1111,
+              "rho": 0.3365,
+              "r2": -0.3292,
+              "rmse": 18.3873
+            },
+            "Deranged_DrugPair_Null": {
+              "r": -0.0065,
+              "rho": -0.0696,
+              "r2": -0.1105,
+              "rmse": 16.8069,
+              "mean_r_20seeds": -0.0224
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": 0.1507,
+              "ci95_lo": -0.0519,
+              "ci95_hi": 0.3069,
+              "p_positive": 0.9165
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": 0.1595,
+              "ci95_lo": -0.2312,
+              "ci95_hi": 0.4586,
+              "p_positive": 0.7449
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": 0.4448,
+              "ci95_lo": 0.0446,
+              "ci95_hi": 0.9042,
+              "p_positive": 0.9975
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": -0.0557,
+              "ci95_lo": -0.4624,
+              "ci95_hi": 0.5031,
+              "p_positive": 0.477
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.4029,
+              "ci95_lo": 0.1637,
+              "ci95_hi": 0.7904,
+              "p_positive": 1.0
+            }
+          }
+        },
+        "synergy_loewe": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": -0.1656,
+              "rho": -0.2873,
+              "r2": -0.0579,
+              "rmse": 15.6447
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": -0.1635,
+              "rho": -0.3038,
+              "r2": -0.0574,
+              "rmse": 15.641
+            },
+            "Plain_Linear_Delta": {
+              "r": -0.1955,
+              "rho": -0.153,
+              "r2": -0.1558,
+              "rmse": 16.3525
+            },
+            "WREN_Core_TxOnly": {
+              "r": -0.1222,
+              "rho": -0.3284,
+              "r2": -1.9663,
+              "rmse": 26.1973
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.0028,
+              "rho": -0.2546,
+              "r2": -2.2101,
+              "rmse": 27.2527
+            },
+            "Deranged_DrugPair_Null": {
+              "r": -0.0085,
+              "rho": -0.0999,
+              "r2": -1.695,
+              "rmse": 24.9706,
+              "mean_r_20seeds": -0.0254
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": 0.0733,
+              "ci95_lo": -0.2316,
+              "ci95_hi": 0.3222,
+              "p_positive": 0.697
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": -0.1136,
+              "ci95_lo": -0.4174,
+              "ci95_hi": 0.0444,
+              "p_positive": 0.0759
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": 0.0413,
+              "ci95_lo": -0.2428,
+              "ci95_hi": 0.2492,
+              "p_positive": 0.6198
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": 0.1683,
+              "ci95_lo": -0.3605,
+              "ci95_hi": 0.6096,
+              "p_positive": 0.7108
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.1663,
+              "ci95_lo": -0.3583,
+              "ci95_hi": 0.6037,
+              "p_positive": 0.7104
+            }
+          }
+        },
+        "synergy_zip": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": 0.1291,
+              "rho": -0.0557,
+              "r2": -0.1307,
+              "rmse": 17.756
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": -0.3324,
+              "rho": -0.4152,
+              "r2": -0.2866,
+              "rmse": 18.9408
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.1248,
+              "rho": -0.0699,
+              "r2": -0.0524,
+              "rmse": 17.1302
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.1964,
+              "rho": -0.0572,
+              "r2": -0.0567,
+              "rmse": 17.1657
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.0972,
+              "rho": 0.2183,
+              "r2": -0.6916,
+              "rmse": 21.7183
+            },
+            "Deranged_DrugPair_Null": {
+              "r": 0.0186,
+              "rho": -0.2393,
+              "r2": -0.1664,
+              "rmse": 18.0347,
+              "mean_r_20seeds": -0.0233
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": 0.0716,
+              "ci95_lo": -0.0739,
+              "ci95_hi": 0.1952,
+              "p_positive": 0.8581
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": 0.1778,
+              "ci95_lo": -0.2847,
+              "ci95_hi": 0.4603,
+              "p_positive": 0.7274
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": 0.5288,
+              "ci95_lo": 0.0359,
+              "ci95_hi": 1.0098,
+              "p_positive": 0.9951
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": -0.0319,
+              "ci95_lo": -0.475,
+              "ci95_hi": 0.572,
+              "p_positive": 0.5154
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.4296,
+              "ci95_lo": 0.1664,
+              "ci95_hi": 0.8717,
+              "p_positive": 1.0
+            }
+          }
+        }
+      }
+    },
+    "pair_consensus_disjoint_at_least_one_unseen": {
+      "n_rows_evaluated": 99,
+      "n_unique_pairs": 99,
+      "targets": {
+        "css_ri": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": 0.8096,
+              "rho": 0.6937,
+              "r2": 0.5617,
+              "rmse": 16.6838
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": 0.6273,
+              "rho": 0.6967,
+              "r2": -0.4259,
+              "rmse": 30.0923
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.1193,
+              "rho": -0.0263,
+              "r2": -0.203,
+              "rmse": 27.6395
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.0335,
+              "rho": 0.0333,
+              "r2": -6.2547,
+              "rmse": 67.8756
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.557,
+              "rho": 0.5233,
+              "r2": -0.1716,
+              "rmse": 27.2773
+            },
+            "Deranged_DrugPair_Null": {
+              "r": 0.0371,
+              "rho": 0.1093,
+              "r2": -6.2237,
+              "rmse": 67.7307,
+              "mean_r_20seeds": 0.0588
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": -0.0858,
+              "ci95_lo": -0.2521,
+              "ci95_hi": 0.1033,
+              "p_positive": 0.1907
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": -0.0037,
+              "ci95_lo": -0.2662,
+              "ci95_hi": 0.235,
+              "p_positive": 0.4924
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": -0.5938,
+              "ci95_lo": -0.9329,
+              "ci95_hi": -0.3406,
+              "p_positive": 0.0
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": -0.2526,
+              "ci95_lo": -0.356,
+              "ci95_hi": -0.1285,
+              "p_positive": 0.0
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": -0.0703,
+              "ci95_lo": -0.2824,
+              "ci95_hi": 0.0271,
+              "p_positive": 0.1133
+            }
+          }
+        },
+        "synergy_bliss": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": 0.167,
+              "rho": 0.1545,
+              "r2": 0.0147,
+              "rmse": 19.3866
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": -0.1629,
+              "rho": -0.261,
+              "r2": -0.0871,
+              "rmse": 20.3632
+            },
+            "Plain_Linear_Delta": {
+              "r": -0.0279,
+              "rho": -0.0025,
+              "r2": -0.0578,
+              "rmse": 20.0867
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.235,
+              "rho": 0.0723,
+              "r2": 0.054,
+              "rmse": 18.9959
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.2577,
+              "rho": 0.2486,
+              "r2": -0.0049,
+              "rmse": 19.5783
+            },
+            "Deranged_DrugPair_Null": {
+              "r": -0.1534,
+              "rho": -0.2363,
+              "r2": -0.1233,
+              "rmse": 20.6998,
+              "mean_r_20seeds": 0.0063
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": 0.2628,
+              "ci95_lo": 0.009,
+              "ci95_hi": 0.5159,
+              "p_positive": 0.9824
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": 0.3883,
+              "ci95_lo": 0.1366,
+              "ci95_hi": 0.6248,
+              "p_positive": 0.9992
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": 0.3979,
+              "ci95_lo": 0.1661,
+              "ci95_hi": 0.5934,
+              "p_positive": 0.9999
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": 0.0908,
+              "ci95_lo": -0.2624,
+              "ci95_hi": 0.3816,
+              "p_positive": 0.7328
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.4207,
+              "ci95_lo": 0.1813,
+              "ci95_hi": 0.6322,
+              "p_positive": 1.0
+            }
+          }
+        },
+        "synergy_loewe": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": -0.1833,
+              "rho": -0.2426,
+              "r2": -0.0409,
+              "rmse": 13.6449
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": -0.1805,
+              "rho": -0.1969,
+              "r2": -0.0403,
+              "rmse": 13.6405
+            },
+            "Plain_Linear_Delta": {
+              "r": -0.1683,
+              "rho": -0.1148,
+              "r2": -0.1138,
+              "rmse": 14.1143
+            },
+            "WREN_Core_TxOnly": {
+              "r": -0.1234,
+              "rho": -0.2177,
+              "r2": -1.3395,
+              "rmse": 20.4559
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": -0.0055,
+              "rho": -0.1837,
+              "r2": -1.5104,
+              "rmse": 21.1898
+            },
+            "Deranged_DrugPair_Null": {
+              "r": -0.1182,
+              "rho": -0.1226,
+              "r2": -1.2459,
+              "rmse": 20.0424,
+              "mean_r_20seeds": 0.022
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": 0.0448,
+              "ci95_lo": -0.1558,
+              "ci95_hi": 0.2046,
+              "p_positive": 0.6387
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": -0.0053,
+              "ci95_lo": -0.1811,
+              "ci95_hi": 0.1701,
+              "p_positive": 0.4384
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": 0.0571,
+              "ci95_lo": -0.108,
+              "ci95_hi": 0.1928,
+              "p_positive": 0.7217
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": 0.1778,
+              "ci95_lo": -0.1895,
+              "ci95_hi": 0.5506,
+              "p_positive": 0.7533
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.1751,
+              "ci95_lo": -0.1902,
+              "ci95_hi": 0.5465,
+              "p_positive": 0.7512
+            }
+          }
+        },
+        "synergy_zip": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": 0.142,
+              "rho": 0.1468,
+              "r2": -0.0034,
+              "rmse": 20.9389
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": -0.1639,
+              "rho": -0.2704,
+              "r2": -0.0979,
+              "rmse": 21.9031
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.0734,
+              "rho": 0.0151,
+              "r2": -0.0299,
+              "rmse": 21.2141
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.2733,
+              "rho": 0.0979,
+              "r2": 0.0721,
+              "rmse": 20.1357
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.2497,
+              "rho": 0.1864,
+              "r2": -0.1117,
+              "rmse": 22.0405
+            },
+            "Deranged_DrugPair_Null": {
+              "r": -0.1483,
+              "rho": -0.1698,
+              "r2": -0.167,
+              "rmse": 22.5811,
+              "mean_r_20seeds": -0.0029
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": 0.2,
+              "ci95_lo": -0.0138,
+              "ci95_hi": 0.4309,
+              "p_positive": 0.9581
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": 0.4216,
+              "ci95_lo": 0.1399,
+              "ci95_hi": 0.678,
+              "p_positive": 0.9989
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": 0.4372,
+              "ci95_lo": 0.1753,
+              "ci95_hi": 0.6627,
+              "p_positive": 1.0
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": 0.1077,
+              "ci95_lo": -0.2753,
+              "ci95_hi": 0.4266,
+              "p_positive": 0.7475
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.4135,
+              "ci95_lo": 0.1382,
+              "ci95_hi": 0.6732,
+              "p_positive": 0.9986
+            }
+          }
+        }
+      }
+    },
+    "row_level_all_held_out_pair_5fold": {
+      "n_rows_evaluated": 3048,
+      "n_unique_pairs": 99,
+      "targets": {
+        "css_ri": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": 0.7405,
+              "rho": 0.73,
+              "r2": 0.5309,
+              "rmse": 14.2012
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": 0.7092,
+              "rho": 0.7305,
+              "r2": 0.2626,
+              "rmse": 17.8045
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.2357,
+              "rho": 0.2587,
+              "r2": 0.0087,
+              "rmse": 20.6434
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.1432,
+              "rho": 0.1999,
+              "r2": -0.1376,
+              "rmse": 22.1146
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.7396,
+              "rho": 0.7182,
+              "r2": 0.5455,
+              "rmse": 13.9779
+            },
+            "Deranged_DrugPair_Null": {
+              "r": 0.008,
+              "rho": -0.022,
+              "r2": -0.2831,
+              "rmse": 23.4865,
+              "mean_r_20seeds": 0.0006
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": -0.0924,
+              "ci95_lo": -0.1829,
+              "ci95_hi": -0.0044,
+              "p_positive": 0.0195
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": 0.1353,
+              "ci95_lo": 0.0325,
+              "ci95_hi": 0.2728,
+              "p_positive": 0.9956
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": -0.5659,
+              "ci95_lo": -0.7234,
+              "ci95_hi": -0.3179,
+              "p_positive": 0.0
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": -0.0008,
+              "ci95_lo": -0.0282,
+              "ci95_hi": 0.0479,
+              "p_positive": 0.5249
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.0304,
+              "ci95_lo": -0.0023,
+              "ci95_hi": 0.0828,
+              "p_positive": 0.9628
+            }
+          }
+        },
+        "synergy_bliss": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": 0.2884,
+              "rho": 0.2625,
+              "r2": 0.0544,
+              "rmse": 14.8683
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": -0.0361,
+              "rho": -0.0442,
+              "r2": -0.0008,
+              "rmse": 15.2964
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.1224,
+              "rho": 0.1304,
+              "r2": 0.0142,
+              "rmse": 15.1809
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.1079,
+              "rho": 0.1357,
+              "r2": 0.0072,
+              "rmse": 15.2348
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.6719,
+              "rho": 0.4675,
+              "r2": 0.4366,
+              "rmse": 11.477
+            },
+            "Deranged_DrugPair_Null": {
+              "r": -0.0049,
+              "rho": -0.0102,
+              "r2": -0.0312,
+              "rmse": 15.5272,
+              "mean_r_20seeds": -0.0022
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": -0.0145,
+              "ci95_lo": -0.0396,
+              "ci95_hi": 0.0114,
+              "p_positive": 0.141
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": 0.1128,
+              "ci95_lo": 0.0617,
+              "ci95_hi": 0.166,
+              "p_positive": 1.0
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": 0.144,
+              "ci95_lo": 0.0774,
+              "ci95_hi": 0.2196,
+              "p_positive": 1.0
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": 0.3834,
+              "ci95_lo": 0.2564,
+              "ci95_hi": 0.4222,
+              "p_positive": 1.0
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.708,
+              "ci95_lo": 0.6125,
+              "ci95_hi": 0.8018,
+              "p_positive": 1.0
+            }
+          }
+        },
+        "synergy_loewe": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": -0.082,
+              "rho": -0.0366,
+              "r2": -0.0486,
+              "rmse": 13.5271
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": -0.0875,
+              "rho": -0.0888,
+              "r2": -0.0034,
+              "rmse": 13.2323
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.2059,
+              "rho": 0.2179,
+              "r2": 0.0375,
+              "rmse": 12.9599
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.1174,
+              "rho": 0.1636,
+              "r2": -0.0633,
+              "rmse": 13.6212
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.184,
+              "rho": 0.1831,
+              "r2": -0.0406,
+              "rmse": 13.4751
+            },
+            "Deranged_DrugPair_Null": {
+              "r": -0.0021,
+              "rho": 0.0079,
+              "r2": -0.1576,
+              "rmse": 14.2128,
+              "mean_r_20seeds": 0.0073
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": -0.0885,
+              "ci95_lo": -0.1561,
+              "ci95_hi": -0.0165,
+              "p_positive": 0.009
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": 0.1195,
+              "ci95_lo": 0.0346,
+              "ci95_hi": 0.2211,
+              "p_positive": 0.9983
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": 0.2049,
+              "ci95_lo": 0.0489,
+              "ci95_hi": 0.3854,
+              "p_positive": 0.9961
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": 0.266,
+              "ci95_lo": 0.0801,
+              "ci95_hi": 0.3794,
+              "p_positive": 0.999
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.2716,
+              "ci95_lo": 0.1158,
+              "ci95_hi": 0.4575,
+              "p_positive": 1.0
+            }
+          }
+        },
+        "synergy_zip": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": 0.2214,
+              "rho": 0.3184,
+              "r2": 0.0265,
+              "rmse": 10.4017
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": -0.0553,
+              "rho": -0.0462,
+              "r2": -0.0016,
+              "rmse": 10.5507
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.2868,
+              "rho": 0.2716,
+              "r2": 0.0819,
+              "rmse": 10.1012
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.2318,
+              "rho": 0.2103,
+              "r2": 0.0449,
+              "rmse": 10.3027
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.7497,
+              "rho": 0.5435,
+              "r2": 0.5579,
+              "rmse": 7.0097
+            },
+            "Deranged_DrugPair_Null": {
+              "r": 0.0033,
+              "rho": 0.0076,
+              "r2": -0.1024,
+              "rmse": 11.0689,
+              "mean_r_20seeds": -0.0017
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": -0.055,
+              "ci95_lo": -0.104,
+              "ci95_hi": -0.017,
+              "p_positive": 0.0012
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": 0.2285,
+              "ci95_lo": 0.1549,
+              "ci95_hi": 0.3041,
+              "p_positive": 1.0
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": 0.2871,
+              "ci95_lo": 0.1643,
+              "ci95_hi": 0.4138,
+              "p_positive": 1.0
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": 0.5283,
+              "ci95_lo": 0.377,
+              "ci95_hi": 0.5791,
+              "p_positive": 1.0
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.805,
+              "ci95_lo": 0.6671,
+              "ci95_hi": 0.9297,
+              "p_positive": 1.0
+            }
+          }
+        }
+      }
+    },
+    "row_level_almanac_held_out_pair_5fold": {
+      "n_rows_evaluated": 2130,
+      "n_unique_pairs": 36,
+      "targets": {
+        "css_ri": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": 0.7968,
+              "rho": 0.7883,
+              "r2": 0.5971,
+              "rmse": 9.9846
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": 0.8307,
+              "rho": 0.8069,
+              "r2": 0.6374,
+              "rmse": 9.4725
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.5134,
+              "rho": 0.5276,
+              "r2": 0.2594,
+              "rmse": 13.5373
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.484,
+              "rho": 0.4958,
+              "r2": 0.2201,
+              "rmse": 13.8918
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.8232,
+              "rho": 0.7981,
+              "r2": 0.6769,
+              "rmse": 8.941
+            },
+            "Deranged_DrugPair_Null": {
+              "r": 0.064,
+              "rho": 0.0904,
+              "r2": -0.2607,
+              "rmse": 17.6622,
+              "mean_r_20seeds": 0.002
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": -0.0294,
+              "ci95_lo": -0.0758,
+              "ci95_hi": 0.0201,
+              "p_positive": 0.1164
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": 0.42,
+              "ci95_lo": 0.3054,
+              "ci95_hi": 0.5271,
+              "p_positive": 1.0
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": -0.3466,
+              "ci95_lo": -0.4515,
+              "ci95_hi": -0.2574,
+              "p_positive": 0.0
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": 0.0265,
+              "ci95_lo": -0.0073,
+              "ci95_hi": 0.0501,
+              "p_positive": 0.9432
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": -0.0074,
+              "ci95_lo": -0.0336,
+              "ci95_hi": 0.0125,
+              "p_positive": 0.2937
+            }
+          }
+        },
+        "synergy_bliss": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": 0.0743,
+              "rho": 0.1403,
+              "r2": 0.0036,
+              "rmse": 4.9392
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": -0.1039,
+              "rho": -0.1027,
+              "r2": -0.008,
+              "rmse": 4.9678
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.1245,
+              "rho": 0.171,
+              "r2": -0.0031,
+              "rmse": 4.9558
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.1195,
+              "rho": 0.1351,
+              "r2": -0.1502,
+              "rmse": 5.3067
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.294,
+              "rho": 0.3,
+              "r2": -0.0129,
+              "rmse": 4.98
+            },
+            "Deranged_DrugPair_Null": {
+              "r": -0.0263,
+              "rho": -0.0127,
+              "r2": -0.3031,
+              "rmse": 5.6483,
+              "mean_r_20seeds": -0.0028
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": -0.005,
+              "ci95_lo": -0.1156,
+              "ci95_hi": 0.1068,
+              "p_positive": 0.4915
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": 0.1457,
+              "ci95_lo": 0.0594,
+              "ci95_hi": 0.2422,
+              "p_positive": 0.9992
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": 0.2234,
+              "ci95_lo": 0.0816,
+              "ci95_hi": 0.3821,
+              "p_positive": 0.9991
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": 0.2197,
+              "ci95_lo": 0.1076,
+              "ci95_hi": 0.3518,
+              "p_positive": 0.9999
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.3979,
+              "ci95_lo": 0.2389,
+              "ci95_hi": 0.5883,
+              "p_positive": 1.0
+            }
+          }
+        },
+        "synergy_loewe": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": 0.2441,
+              "rho": 0.241,
+              "r2": 0.0595,
+              "rmse": 11.2836
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": -0.1037,
+              "rho": -0.0905,
+              "r2": -0.0067,
+              "rmse": 11.6741
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.2831,
+              "rho": 0.2212,
+              "r2": 0.0541,
+              "rmse": 11.3165
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.1654,
+              "rho": 0.1944,
+              "r2": -0.2216,
+              "rmse": 12.86
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.317,
+              "rho": 0.3081,
+              "r2": -0.052,
+              "rmse": 11.9343
+            },
+            "Deranged_DrugPair_Null": {
+              "r": 0.0007,
+              "rho": -0.014,
+              "r2": -0.4398,
+              "rmse": 13.9613,
+              "mean_r_20seeds": -0.001
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": -0.1177,
+              "ci95_lo": -0.2082,
+              "ci95_hi": 0.0059,
+              "p_positive": 0.0359
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": 0.1648,
+              "ci95_lo": -0.0008,
+              "ci95_hi": 0.3539,
+              "p_positive": 0.9743
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": 0.2691,
+              "ci95_lo": 0.0275,
+              "ci95_hi": 0.5143,
+              "p_positive": 0.9845
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": 0.0729,
+              "ci95_lo": -0.1128,
+              "ci95_hi": 0.2592,
+              "p_positive": 0.7797
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.4207,
+              "ci95_lo": 0.1581,
+              "ci95_hi": 0.678,
+              "p_positive": 0.999
+            }
+          }
+        },
+        "synergy_zip": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": 0.1886,
+              "rho": 0.4102,
+              "r2": 0.0348,
+              "rmse": 4.2222
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": -0.1748,
+              "rho": -0.1871,
+              "r2": -0.0217,
+              "rmse": 4.3439
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.3797,
+              "rho": 0.4109,
+              "r2": 0.1435,
+              "rmse": 3.9773
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.2943,
+              "rho": 0.3651,
+              "r2": -0.0079,
+              "rmse": 4.3144
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.5242,
+              "rho": 0.5756,
+              "r2": 0.2213,
+              "rmse": 3.7923
+            },
+            "Deranged_DrugPair_Null": {
+              "r": 0.0513,
+              "rho": 0.0886,
+              "r2": -0.2974,
+              "rmse": 4.895,
+              "mean_r_20seeds": 0.0042
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": -0.0854,
+              "ci95_lo": -0.1479,
+              "ci95_hi": -0.0001,
+              "p_positive": 0.0248
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": 0.243,
+              "ci95_lo": 0.1498,
+              "ci95_hi": 0.3781,
+              "p_positive": 1.0
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": 0.4691,
+              "ci95_lo": 0.3287,
+              "ci95_hi": 0.6432,
+              "p_positive": 1.0
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": 0.3356,
+              "ci95_lo": 0.2648,
+              "ci95_hi": 0.4196,
+              "p_positive": 1.0
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.699,
+              "ci95_lo": 0.5597,
+              "ci95_hi": 0.8526,
+              "p_positive": 1.0
+            }
+          }
+        }
+      }
+    },
+    "row_level_exact_cell_held_out_pair_5fold": {
+      "n_rows_evaluated": 108,
+      "n_unique_pairs": 37,
+      "targets": {
+        "css_ri": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": 0.8335,
+              "rho": 0.8167,
+              "r2": 0.6775,
+              "rmse": 12.537
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": 0.851,
+              "rho": 0.851,
+              "r2": 0.6757,
+              "rmse": 12.572
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.7421,
+              "rho": 0.5564,
+              "r2": 0.5507,
+              "rmse": 14.797
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.6913,
+              "rho": 0.3819,
+              "r2": 0.468,
+              "rmse": 16.1011
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.8471,
+              "rho": 0.8001,
+              "r2": 0.7174,
+              "rmse": 11.7343
+            },
+            "Deranged_DrugPair_Null": {
+              "r": 0.1265,
+              "rho": 0.1273,
+              "r2": -0.4223,
+              "rmse": 26.3269,
+              "mean_r_20seeds": -0.0117
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": -0.0508,
+              "ci95_lo": -0.1208,
+              "ci95_hi": 0.0011,
+              "p_positive": 0.028
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": 0.5648,
+              "ci95_lo": 0.3325,
+              "ci95_hi": 0.7363,
+              "p_positive": 1.0
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": -0.1596,
+              "ci95_lo": -0.32,
+              "ci95_hi": -0.0628,
+              "p_positive": 0.0001
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": 0.0136,
+              "ci95_lo": -0.0333,
+              "ci95_hi": 0.0669,
+              "p_positive": 0.7007
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": -0.0038,
+              "ci95_lo": -0.0425,
+              "ci95_hi": 0.0384,
+              "p_positive": 0.4106
+            }
+          }
+        },
+        "synergy_bliss": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": -0.1556,
+              "rho": -0.2068,
+              "r2": -0.0311,
+              "rmse": 6.0843
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": -0.1919,
+              "rho": -0.2165,
+              "r2": -0.0276,
+              "rmse": 6.0741
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.3391,
+              "rho": 0.2543,
+              "r2": 0.1143,
+              "rmse": 5.6389
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.2846,
+              "rho": 0.1494,
+              "r2": 0.0704,
+              "rmse": 5.7772
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.3614,
+              "rho": 0.1506,
+              "r2": 0.1196,
+              "rmse": 5.6222
+            },
+            "Deranged_DrugPair_Null": {
+              "r": -0.0096,
+              "rho": 0.0817,
+              "r2": -0.1567,
+              "rmse": 6.4442,
+              "mean_r_20seeds": -0.0118
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": -0.0546,
+              "ci95_lo": -0.2132,
+              "ci95_hi": 0.0694,
+              "p_positive": 0.2101
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": 0.2942,
+              "ci95_lo": -0.1161,
+              "ci95_hi": 0.6332,
+              "p_positive": 0.918
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": 0.4765,
+              "ci95_lo": 0.0886,
+              "ci95_hi": 0.7516,
+              "p_positive": 0.9915
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": 0.517,
+              "ci95_lo": 0.2298,
+              "ci95_hi": 0.7338,
+              "p_positive": 1.0
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.5533,
+              "ci95_lo": 0.2082,
+              "ci95_hi": 0.7633,
+              "p_positive": 0.997
+            }
+          }
+        },
+        "synergy_loewe": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": -0.0597,
+              "rho": 0.0865,
+              "r2": -0.0128,
+              "rmse": 12.6552
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": -0.0651,
+              "rho": 0.092,
+              "r2": -0.0024,
+              "rmse": 12.5898
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.1374,
+              "rho": 0.1603,
+              "r2": -0.0134,
+              "rmse": 12.6586
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.0379,
+              "rho": 0.0747,
+              "r2": -0.1317,
+              "rmse": 13.3776
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.3092,
+              "rho": 0.3027,
+              "r2": 0.0509,
+              "rmse": 12.2507
+            },
+            "Deranged_DrugPair_Null": {
+              "r": 0.0638,
+              "rho": -0.0128,
+              "r2": -0.1109,
+              "rmse": 13.2536,
+              "mean_r_20seeds": -0.0134
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": -0.0995,
+              "ci95_lo": -0.2192,
+              "ci95_hi": 0.0279,
+              "p_positive": 0.0567
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": -0.0259,
+              "ci95_lo": -0.1764,
+              "ci95_hi": 0.1314,
+              "p_positive": 0.3853
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": 0.103,
+              "ci95_lo": -0.1087,
+              "ci95_hi": 0.2908,
+              "p_positive": 0.8381
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": 0.3688,
+              "ci95_lo": 0.2043,
+              "ci95_hi": 0.5343,
+              "p_positive": 0.9994
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.3743,
+              "ci95_lo": 0.0863,
+              "ci95_hi": 0.62,
+              "p_positive": 0.9942
+            }
+          }
+        },
+        "synergy_zip": {
+          "models": {
+            "Best_Single_Agent": {
+              "r": -0.1679,
+              "rho": -0.275,
+              "r2": -0.0311,
+              "rmse": 5.8466
+            },
+            "Additive_Bliss_Loewe_Null": {
+              "r": -0.1951,
+              "rho": -0.2346,
+              "r2": -0.0258,
+              "rmse": 5.8315
+            },
+            "Plain_Linear_Delta": {
+              "r": 0.584,
+              "rho": 0.5391,
+              "r2": 0.3386,
+              "rmse": 4.6825
+            },
+            "WREN_Core_TxOnly": {
+              "r": 0.7317,
+              "rho": 0.6315,
+              "r2": 0.5337,
+              "rmse": 3.9319
+            },
+            "WREN_Core_Plus_SingleAgent": {
+              "r": 0.7793,
+              "rho": 0.7598,
+              "r2": 0.6071,
+              "rmse": 3.609
+            },
+            "Deranged_DrugPair_Null": {
+              "r": -0.0211,
+              "rho": -0.0541,
+              "r2": -0.6298,
+              "rmse": 7.3506,
+              "mean_r_20seeds": 0.0074
+            }
+          },
+          "bootstrap_ci95": {
+            "wren_tx_vs_plain_linear": {
+              "r_diff": 0.1476,
+              "ci95_lo": 0.0101,
+              "ci95_hi": 0.2492,
+              "p_positive": 0.9825
+            },
+            "wren_tx_vs_deranged_null": {
+              "r_diff": 0.7528,
+              "ci95_lo": 0.52,
+              "ci95_hi": 0.9805,
+              "p_positive": 1.0
+            },
+            "wren_tx_vs_additive_null": {
+              "r_diff": 0.9268,
+              "ci95_lo": 0.6911,
+              "ci95_hi": 1.1037,
+              "p_positive": 1.0
+            },
+            "wren_plus_sa_vs_best_single": {
+              "r_diff": 0.9473,
+              "ci95_lo": 0.6953,
+              "ci95_hi": 1.1549,
+              "p_positive": 1.0
+            },
+            "wren_plus_sa_vs_additive_null": {
+              "r_diff": 0.9744,
+              "ci95_lo": 0.7608,
+              "ci95_hi": 1.1558,
+              "p_positive": 1.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "gtex_v11_2layer_filter": {
+    "n_pairs_total": null,
+    "tier_counts": null,
+    "n_high_vital_targets_missed_by_hvg": null
+  }
+}
