@@ -1,8 +1,8 @@
 # Metric-Conjugate Susceptibility Transport and Sign-Split Schur-Dyson Resolvent Operators for Perturbation and Combination Response
 
 **Author:** Jannces Bueno  
-**Affiliation:** Independent Researcher  
-**Correspondence:** `wrenopen@proton.me`  
+**Affiliation:** Isabela State University, Echague, Philippines  
+**Correspondence:** `jannces.g.bueno@isu.edu.ph`  
 **Code & Frozen Operator (`wren_core.py` v1.0.0, Apache-2.0):** `SHA-256: 8659bf583df6e7cbdcfe94ffcd1636ec9cb52bc835817c0fbd2c650f19395de1`
 
 ---

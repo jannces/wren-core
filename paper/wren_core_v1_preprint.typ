@@ -37,7 +37,7 @@
   ]
   #v(0.5em)
   #text(size: 11pt, weight: "bold")[Jannces Bueno] \
-  #text(size: 9.5pt, style: "italic", fill: rgb("#333333"))[Independent Researcher | Correspondence: #link("mailto:wrenopen@proton.me")[wrenopen\@proton.me]] \
+  #text(size: 9.5pt, style: "italic", fill: rgb("#333333"))[Isabela State University, Echague, Philippines | Correspondence: #link("mailto:jannces.g.bueno@isu.edu.ph")[jannces.g.bueno\@isu.edu.ph]] \
   #v(0.35em)
   #text(size: 8.2pt, fill: rgb("#444444"))[
     Frozen Reference Operator (`wren_core.py` v1.0.0, Apache-2.0): `SHA-256: 8659bf583df6e7cbdcfe94ffcd1636ec9cb52bc835817c0fbd2c650f19395de1`
