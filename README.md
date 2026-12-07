@@ -1,5 +1,7 @@
 # WREN-Core (`wren-core` v1.0.0)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24932870.svg)](https://doi.org/10.5281/zenodo.24932870)
+
 Unified Metric-Conjugate Susceptibility and Sign-Split Schur-Dyson Resolvent Operator (Layers 0, 1, and 2) for perturbation biology, nonlinear physical systems, and zero-leakage drug-combination readout.
 
 ## Frozen Core Integrity
@@ -47,6 +49,7 @@ disc = model.scattering_discordance(d_a, d_b)
 
 ## Preprint, Figures, & Reproduction Bundle
 
+- Zenodo Archive (DOI): https://doi.org/10.5281/zenodo.24932870
 - Compiled Preprint PDF: `paper/wren_core_v1_preprint.pdf`
 - Canonical Manuscript & Typst Source: `paper/wren_core_preprint_draft.md`, `paper/wren_core_v1_preprint.typ`
 - Publication Figures (300-DPI PNG + Vector PDF): `paper/figures/` (`fig1_synthetic_validation`, `fig2_hardware_sysid`, `fig3_single_gene_transfer`, `fig4_combinatorial_pharmacology`)
